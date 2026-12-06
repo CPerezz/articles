@@ -1,0 +1,16 @@
+{
+ "unconfirmed_rows": 141205,
+ "unconfirmed_addresses": 30912,
+ "with_a_later_confirmed_creation_at_the_address": {
+  "rows": 115426,
+  "of_them_same_code": 114585,
+  "blocks_until_it_median": 812439.0,
+  "blocks_until_it_max": 2192476
+ },
+ "with_an_earlier_confirmed_creation_only": 0,
+ "with_no_confirmed_creation_at_the_address_in_the_window": 24769,
+ "unconfirmed_rows_whose_code_is_also_confirmed_somewhere": 124254,
+ "confirmed_rows": 23971596,
+ "confirmed_rows_sharing_block_and_address_with_another": 375,
+ "same_for_all_rows_with_code": 1871
+}

@@ -1,0 +1,57 @@
+{
+ "all_creations": {
+  "n": 23971596,
+  "top_level": 563574,
+  "init_bytes": 9839745554,
+  "top_level_init_bytes": 3958888682
+ },
+ "duplicates_outside_first_block": {
+  "n": 22854968,
+  "top_level": 233730,
+  "init_bytes": 4894227485,
+  "top_level_init_bytes": 1419054619,
+  "top_level_code_bytes": 721377157,
+  "top_level_over_1000": 165116
+ },
+ "rows_in_first_block_of_new_codes": {
+  "n": 1116628,
+  "codes": 1087638,
+  "init_bytes": 4945518069,
+  "top_level_init_bytes": 2539834063,
+  "top_level": 329844
+ },
+ "first_block_duplicate_top_level_init_bytes_bounds": [
+  5212768,
+  5262174
+ ],
+ "by_size_class_and_origin": [
+  {
+   "cls": "45",
+   "n": 20373418,
+   "top_level": 448,
+   "code_bytes": 916803810
+  },
+  {
+   "cls": "over_1000",
+   "n": 338143,
+   "top_level": 165116,
+   "code_bytes": 1876643514
+  },
+  {
+   "cls": "small",
+   "n": 2143407,
+   "top_level": 68166,
+   "code_bytes": 263262602
+  }
+ ],
+ "blocks": {
+  "with_100_or_more_duplicates": 82328,
+  "blocks": 2628000
+ },
+ "duplicates_in_busiest_1pct_of_blocks": 6913488,
+ "duplicates_in_busiest_5pct_of_blocks": 18632531,
+ "bal_saved_in_busiest_1pct_by_saving": 616642836.0,
+ "codes_copied_100_times_or_more": 809,
+ "codes_copied_1000_times_or_more": 209,
+ "top10_codes_share_of_duplicates": 19744571.0
+}

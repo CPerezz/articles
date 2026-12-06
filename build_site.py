@@ -22,6 +22,21 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 # --------------------------------------------------------------------------- #
 ARTICLES = [
     {
+        "folder": "faster-path-pq-key-rotation",
+        "source": "faster-path-pq-key-rotation.md",
+        "eyebrow": "EIPS · POST-QUANTUM",
+        "card_title": "A plausible, much faster path towards PQ-EL key rotation exists. "
+                      "And here's what it'll cost us",
+        "date": "2026",
+        "tags": "Ethereum · EIP-8141 · EIP-8298 · post-quantum",
+        "blurb": "SETCODEFROM turns an account into a contract; a set-key operation inside frame "
+                 "transactions only swaps its key. Nineteen diagrams on how each works, why set-key has me "
+                 "reconsidering SETCODEFROM's place in Hegotá, and what it would cost: a job that isn't "
+                 "the protocol's, a split that stays, a change that sticks, and a year of mainnet in which "
+                 "95.5% of new contracts were copies.",
+        "repo": "faster-path-pq-key-rotation/",
+    },
+    {
         "folder": "setcodefrom-state-backed-validation",
         "source": "setcodefrom-state-backed-validation.md",
         "eyebrow": "EIPS · SECURITY",
@@ -174,8 +189,12 @@ def inline(text):
 
     text = re.sub(r"`([^`]+)`", stash, text)
     text = html.escape(text, quote=False)
-    text = re.sub(r"\[([^\]]+)\]\(([^)]+)\)",
-                  lambda m: f'<a href="{m.group(2)}" target="_blank" rel="noopener">{m.group(1)}</a>', text)
+
+    def link(m):  # a link within the page stays in the tab
+        new_tab = "" if m.group(2).startswith("#") else ' target="_blank" rel="noopener"'
+        return f'<a href="{m.group(2)}"{new_tab}>{m.group(1)}</a>'
+
+    text = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", link, text)
     text = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", text)
     text = re.sub(r"(?<!\*)\*([^*]+)\*(?!\*)", r"<em>\1</em>", text)
     text = re.sub(r"(?<![\w*])_([^_]+)_(?![\w])", r"<em>\1</em>", text)

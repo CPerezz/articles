@@ -1,0 +1,33 @@
+{
+ "duplicates_of_45_bytes": 20391142,
+ "codes_read": 400,
+ "duplicates_covered": 20370144,
+ "covered_that_are_erc1167": 20366177,
+ "distinct_implementations_among_them": 395,
+ "top_implementations": [
+  [
+   "0x0de8bf93da2f7eecb3d9169422413a9bef4ef628",
+   10990024
+  ],
+  [
+   "0x0a252663dbcc0b073063d6420a40319e438cfa59",
+   3168441
+  ],
+  [
+   "0x0aa24133f7dbc5b4fdd4bf53ec8d0fa5f34b55f7",
+   2823394
+  ],
+  [
+   "0x3ccb891089d53e2faaf0decde04b41c3fce1a107",
+   901921
+  ],
+  [
+   "0x1bc8f124e7e320c71a6394de0458e8d7ea27623e",
+   549506
+  ],
+  [
+   "0x26f8fae1387718e514447d601d617db246677710",
+   334312
+  ]
+ ]
+}
