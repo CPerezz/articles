@@ -1,0 +1,162 @@
+{
+ "unconfirmed_sample": {
+  "sampled": 150,
+  "no_code_at_end_of_its_block": 150,
+  "no_code_at_pin": 11,
+  "code_of_the_listed_size_at_its_block": 0
+ },
+ "tops": [
+  {
+   "list": "by_count",
+   "size": 45,
+   "duplicates": 10990024,
+   "example": "0x53086d4552c7eab6ccc0e0bb4cb7db9c9e7cf821",
+   "implementation": "0x0de8bf93da2f7eecb3d9169422413a9bef4ef628",
+   "impl_code_size": 3821
+  },
+  {
+   "list": "by_count",
+   "size": 45,
+   "duplicates": 3168441,
+   "example": "0x85d39c4685a26b2812b094b2831e0d3b4b7b92be",
+   "implementation": "0x0a252663dbcc0b073063d6420a40319e438cfa59",
+   "impl_code_size": 16053
+  },
+  {
+   "list": "by_count",
+   "size": 45,
+   "duplicates": 2823394,
+   "example": "0x255ef091db4bb557b5cdc97275c66229c5f0d6ed",
+   "implementation": "0x0aa24133f7dbc5b4fdd4bf53ec8d0fa5f34b55f7",
+   "impl_code_size": 1838
+  },
+  {
+   "list": "by_count",
+   "size": 45,
+   "duplicates": 901921,
+   "example": "0xb70227a1d21d26d377583a0f3966f471d5fb6e5b",
+   "implementation": "0x3ccb891089d53e2faaf0decde04b41c3fce1a107",
+   "impl_code_size": 1483
+  },
+  {
+   "list": "by_count",
+   "size": 45,
+   "duplicates": 549506,
+   "example": "0x565fd8961432de048018d1ad6d7ed97a2bdfc83c",
+   "implementation": "0x1bc8f124e7e320c71a6394de0458e8d7ea27623e",
+   "impl_code_size": 1923
+  },
+  {
+   "list": "by_count",
+   "size": 45,
+   "duplicates": 334312,
+   "example": "0xc564d16a9ed559ab4eb150ed83caaf48ff6a318c",
+   "implementation": "0x26f8fae1387718e514447d601d617db246677710",
+   "impl_code_size": 13459
+  },
+  {
+   "list": "by_count",
+   "size": 171,
+   "duplicates": 284292,
+   "example": "0x139bb6168dfb6ff1dd29a674420743b56e55793a",
+   "implementation": "",
+   "impl_code_size": null
+  },
+  {
+   "list": "by_count",
+   "size": 45,
+   "duplicates": 265500,
+   "example": "0xd4ddec8e6777add118f3b0f9a5796ff75e86a071",
+   "implementation": "0x42bca2a5593c3b6dc2ebaf62db7e7f6e1d273794",
+   "impl_code_size": 5132
+  },
+  {
+   "list": "by_bytes",
+   "size": 11293,
+   "duplicates": 60415,
+   "example": "0x4425d6b2b31a74da98434c7d7590a80ddcb7f365",
+   "implementation": "",
+   "impl_code_size": null
+  },
+  {
+   "list": "by_bytes",
+   "size": 45,
+   "duplicates": 10990024,
+   "example": "0x53086d4552c7eab6ccc0e0bb4cb7db9c9e7cf821",
+   "implementation": "0x0de8bf93da2f7eecb3d9169422413a9bef4ef628",
+   "impl_code_size": 3821
+  },
+  {
+   "list": "by_bytes",
+   "size": 45,
+   "duplicates": 3168441,
+   "example": "0x85d39c4685a26b2812b094b2831e0d3b4b7b92be",
+   "implementation": "0x0a252663dbcc0b073063d6420a40319e438cfa59",
+   "impl_code_size": 16053
+  },
+  {
+   "list": "by_bytes",
+   "size": 45,
+   "duplicates": 2823394,
+   "example": "0x255ef091db4bb557b5cdc97275c66229c5f0d6ed",
+   "implementation": "0x0aa24133f7dbc5b4fdd4bf53ec8d0fa5f34b55f7",
+   "impl_code_size": 1838
+  },
+  {
+   "list": "by_bytes",
+   "size": 9260,
+   "duplicates": 10022,
+   "example": "0x0edfef9fc4ff3f7911e9332bbb81d824647bca51",
+   "implementation": "",
+   "impl_code_size": null
+  },
+  {
+   "list": "by_bytes",
+   "size": 5150,
+   "duplicates": 14888,
+   "example": "0xcf670fc120b4f5f0e0e1b01fdc6b2040b888cce9",
+   "implementation": "",
+   "impl_code_size": null
+  },
+  {
+   "list": "by_bytes",
+   "size": 171,
+   "duplicates": 284292,
+   "example": "0x139bb6168dfb6ff1dd29a674420743b56e55793a",
+   "implementation": "",
+   "impl_code_size": null
+  },
+  {
+   "list": "by_bytes",
+   "size": 45,
+   "duplicates": 901921,
+   "example": "0x6f278b89f4470221d69181a80bec1e3e9dcb190e",
+   "implementation": "0x3ccb891089d53e2faaf0decde04b41c3fce1a107",
+   "impl_code_size": 1483
+  }
+ ],
+ "families": [
+  {
+   "code_hash": "0x562d59a51820d47f520c975e0b2bcffac644a509749a3161f481f57b6e826d21",
+   "distinct_blocks": 96471
+  },
+  {
+   "code_hash": "0x1b460c826a854d61dca82f718e088b8b4c4082ffeb93752d7691bc62c51dc028",
+   "distinct_blocks": 41502
+  },
+  {
+   "code_hash": "0x83cdfe90151e2af14e5519f684d28405cf0cc0037481c82718f504e5a660f04e",
+   "distinct_blocks": 16717
+  }
+ ],
+ "window_first_seen_codes_by_size": [
+  1087638,
+  218039,
+  368315,
+  501284
+ ],
+ "dups_by_first": [
+  21503938,
+  1380020
+ ]
+}
