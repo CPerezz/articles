@@ -1,0 +1,1677 @@
+d	fam	n_sd	n_tx	wei
+2025-12-17	2 XEN Torrent proxies	384	3	0
+2025-12-17	3 ephemeral: deploy tx	3	3	0
+2025-12-17	4 ephemeral: via contract call	157	92	1641177930289524138
+2025-12-17	5 existing contract, other	2	2	0
+2025-12-18	1 builder payment	1	1	1622631229250655884
+2025-12-18	2 XEN Torrent proxies	10	1	0
+2025-12-18	3 ephemeral: deploy tx	3	3	80980492671070
+2025-12-18	4 ephemeral: via contract call	650	535	17450254117481307536
+2025-12-18	5 existing contract, other	19	10	0
+2025-12-19	1 builder payment	2	2	905247557324977777
+2025-12-19	2 XEN Torrent proxies	1896	19	0
+2025-12-19	3 ephemeral: deploy tx	1	1	349663457000000
+2025-12-19	4 ephemeral: via contract call	629	563	12839130607034266888
+2025-12-19	5 existing contract, other	1	1	0
+2025-12-20	2 XEN Torrent proxies	8975	77	0
+2025-12-20	3 ephemeral: deploy tx	13	13	2524987547073957
+2025-12-20	4 ephemeral: via contract call	390	389	9380624801581877113
+2025-12-20	5 existing contract, other	2	2	0
+2025-12-21	1 builder payment	1	1	374047959342419851
+2025-12-21	2 XEN Torrent proxies	4536	43	0
+2025-12-21	4 ephemeral: via contract call	302	236	4567937271172374217
+2025-12-21	5 existing contract, other	7	6	0
+2025-12-22	1 builder payment	3	3	1141826964040543234
+2025-12-22	2 XEN Torrent proxies	1600	16	0
+2025-12-22	4 ephemeral: via contract call	595	590	13607029652003264286
+2025-12-22	5 existing contract, other	98	98	0
+2025-12-23	2 XEN Torrent proxies	159	3	0
+2025-12-23	3 ephemeral: deploy tx	2	2	5999955724150
+2025-12-23	4 ephemeral: via contract call	767	759	36195112133245144266
+2025-12-23	5 existing contract, other	6	5	0
+2025-12-24	2 XEN Torrent proxies	126	5	0
+2025-12-24	3 ephemeral: deploy tx	57	57	121349520557137224100
+2025-12-24	4 ephemeral: via contract call	711	708	16357732324494166634
+2025-12-24	5 existing contract, other	6	6	0
+2025-12-25	2 XEN Torrent proxies	276	4	0
+2025-12-25	3 ephemeral: deploy tx	204	204	1270122000000000000000
+2025-12-25	4 ephemeral: via contract call	481	475	19180013820327013091
+2025-12-25	5 existing contract, other	2	2	0
+2025-12-26	2 XEN Torrent proxies	1809	21	0
+2025-12-26	3 ephemeral: deploy tx	66	66	1297296301035715935238
+2025-12-26	4 ephemeral: via contract call	474	469	21821704650463120505
+2025-12-26	5 existing contract, other	2	2	0
+2025-12-27	2 XEN Torrent proxies	11103	99	0
+2025-12-27	3 ephemeral: deploy tx	8	8	47953119548521
+2025-12-27	4 ephemeral: via contract call	413	405	35646468937080980702
+2025-12-27	5 existing contract, other	9	9	17700000000000000
+2025-12-28	2 XEN Torrent proxies	7931	68	0
+2025-12-28	3 ephemeral: deploy tx	4	4	549017144659000
+2025-12-28	4 ephemeral: via contract call	217	212	19569274747656436537
+2025-12-28	5 existing contract, other	3	3	0
+2025-12-29	1 builder payment	1	1	153866013028043400
+2025-12-29	2 XEN Torrent proxies	439	5	0
+2025-12-29	3 ephemeral: deploy tx	7	7	4732842758123784
+2025-12-29	4 ephemeral: via contract call	623	617	21179619140073846977
+2025-12-29	5 existing contract, other	2	2	0
+2025-12-30	2 XEN Torrent proxies	153	2	0
+2025-12-30	4 ephemeral: via contract call	751	740	26440771774118034959
+2025-12-30	5 existing contract, other	61	56	0
+2025-12-31	1 builder payment	1	1	5502552673620511
+2025-12-31	2 XEN Torrent proxies	775	8	0
+2025-12-31	3 ephemeral: deploy tx	3	3	1011413822186464
+2025-12-31	4 ephemeral: via contract call	607	604	15249620905763847015
+2025-12-31	5 existing contract, other	2	2	0
+2026-01-01	2 XEN Torrent proxies	3447	28	0
+2026-01-01	3 ephemeral: deploy tx	2	2	202122474953375
+2026-01-01	4 ephemeral: via contract call	377	376	16093566851009289715
+2026-01-01	5 existing contract, other	5	5	0
+2026-01-02	2 XEN Torrent proxies	1336	12	0
+2026-01-02	3 ephemeral: deploy tx	4	4	1810198199259990411
+2026-01-02	4 ephemeral: via contract call	514	436	14565647933511365709
+2026-01-02	5 existing contract, other	16	16	0
+2026-01-03	1 builder payment	1	1	155718725501276348
+2026-01-03	2 XEN Torrent proxies	4740	40	0
+2026-01-03	3 ephemeral: deploy tx	8	8	1715351280519800
+2026-01-03	4 ephemeral: via contract call	467	458	16149562618945482765
+2026-01-03	5 existing contract, other	10	10	0
+2026-01-04	2 XEN Torrent proxies	2554	28	0
+2026-01-04	3 ephemeral: deploy tx	6	6	672608290247280
+2026-01-04	4 ephemeral: via contract call	276	273	7275674483782640869
+2026-01-04	5 existing contract, other	24	23	0
+2026-01-05	2 XEN Torrent proxies	2063	17	0
+2026-01-05	3 ephemeral: deploy tx	16	11	825872925904000000
+2026-01-05	4 ephemeral: via contract call	653	623	110746547750148217263
+2026-01-05	5 existing contract, other	2	2	0
+2026-01-06	2 XEN Torrent proxies	756	14	0
+2026-01-06	3 ephemeral: deploy tx	7	6	41298300100000000
+2026-01-06	4 ephemeral: via contract call	783	773	28268351900054397682
+2026-01-06	5 existing contract, other	12	11	0
+2026-01-07	2 XEN Torrent proxies	128	1	0
+2026-01-07	3 ephemeral: deploy tx	6	6	2157418594585600
+2026-01-07	4 ephemeral: via contract call	769	759	31881289992920909326
+2026-01-07	5 existing contract, other	5	5	28055511178576773
+2026-01-08	1 builder payment	1	1	102130919616755701
+2026-01-08	2 XEN Torrent proxies	276	3	0
+2026-01-08	3 ephemeral: deploy tx	7	6	2509656340400000
+2026-01-08	4 ephemeral: via contract call	674	665	18588597683756429755
+2026-01-08	5 existing contract, other	2	2	0
+2026-01-09	1 builder payment	1	1	6265313547754167
+2026-01-09	2 XEN Torrent proxies	264	3	0
+2026-01-09	3 ephemeral: deploy tx	8	8	300000000000000
+2026-01-09	4 ephemeral: via contract call	554	543	19388856539634362919
+2026-01-09	5 existing contract, other	2	2	0
+2026-01-10	2 XEN Torrent proxies	3942	33	0
+2026-01-10	3 ephemeral: deploy tx	6	6	0
+2026-01-10	4 ephemeral: via contract call	338	328	10612665039606709482
+2026-01-10	5 existing contract, other	5	5	0
+2026-01-11	1 builder payment	2	2	156532690106730420
+2026-01-11	2 XEN Torrent proxies	1246	36	0
+2026-01-11	3 ephemeral: deploy tx	8	8	1482129343800000
+2026-01-11	4 ephemeral: via contract call	237	229	12383211445494591514
+2026-01-11	5 existing contract, other	2	2	0
+2026-01-12	1 builder payment	4	4	679219919555305825
+2026-01-12	2 XEN Torrent proxies	153	2	0
+2026-01-12	3 ephemeral: deploy tx	11	10	21201316182400000
+2026-01-12	4 ephemeral: via contract call	640	631	16343577706910848001
+2026-01-12	5 existing contract, other	9	9	0
+2026-01-13	2 XEN Torrent proxies	188	3	0
+2026-01-13	3 ephemeral: deploy tx	21	21	284854107611596
+2026-01-13	4 ephemeral: via contract call	748	734	15388431927819121378
+2026-01-13	5 existing contract, other	2	2	2000000000000000
+2026-01-14	1 builder payment	1	1	64977241828940632
+2026-01-14	2 XEN Torrent proxies	21	2	0
+2026-01-14	3 ephemeral: deploy tx	36	35	133866756980229571
+2026-01-14	4 ephemeral: via contract call	761	752	15502620971661519042
+2026-01-14	5 existing contract, other	40	40	0
+2026-01-15	3 ephemeral: deploy tx	17	17	2311562372000000
+2026-01-15	4 ephemeral: via contract call	701	698	12696272714049447349
+2026-01-15	5 existing contract, other	4	4	0
+2026-01-16	1 builder payment	1	1	27777629738581876
+2026-01-16	2 XEN Torrent proxies	395	5	0
+2026-01-16	3 ephemeral: deploy tx	34	33	939931879512812679
+2026-01-16	4 ephemeral: via contract call	586	571	8779135942342190914
+2026-01-16	5 existing contract, other	3	3	0
+2026-01-17	1 builder payment	1	1	32716630838930754
+2026-01-17	2 XEN Torrent proxies	2913	32	0
+2026-01-17	3 ephemeral: deploy tx	23	23	13085260002367542
+2026-01-17	4 ephemeral: via contract call	329	322	7556681413977662100
+2026-01-17	5 existing contract, other	4	4	0
+2026-01-18	2 XEN Torrent proxies	2259	20	0
+2026-01-18	3 ephemeral: deploy tx	28	28	19241938287956467
+2026-01-18	4 ephemeral: via contract call	222	199	3205128285712162414
+2026-01-18	5 existing contract, other	30	30	0
+2026-01-19	2 XEN Torrent proxies	25	1	0
+2026-01-19	3 ephemeral: deploy tx	15	14	31236248055600000
+2026-01-19	4 ephemeral: via contract call	449	438	17291242340996789085
+2026-01-19	5 existing contract, other	4	4	0
+2026-01-20	3 ephemeral: deploy tx	104	103	415199601904898160
+2026-01-20	4 ephemeral: via contract call	641	626	14335641839391219656
+2026-01-20	5 existing contract, other	17	16	38825368453730256
+2026-01-21	2 XEN Torrent proxies	128	1	0
+2026-01-21	3 ephemeral: deploy tx	204	204	9463504150200000
+2026-01-21	4 ephemeral: via contract call	827	822	29961419309246752353
+2026-01-21	5 existing contract, other	5	5	0
+2026-01-22	3 ephemeral: deploy tx	319	317	450576429730400631
+2026-01-22	4 ephemeral: via contract call	736	725	18159086763610161597
+2026-01-22	5 existing contract, other	4	4	0
+2026-01-23	2 XEN Torrent proxies	600	6	0
+2026-01-23	3 ephemeral: deploy tx	396	394	1455879734931900000
+2026-01-23	4 ephemeral: via contract call	731	712	10261708517363751077
+2026-01-23	5 existing contract, other	1	1	0
+2026-01-24	1 builder payment	1	1	148563620254611241
+2026-01-24	2 XEN Torrent proxies	1999	23	0
+2026-01-24	3 ephemeral: deploy tx	390	389	602033460340446756
+2026-01-24	4 ephemeral: via contract call	482	452	15666317406347133200
+2026-01-24	5 existing contract, other	2	2	0
+2026-01-25	2 XEN Torrent proxies	6410	51	0
+2026-01-25	3 ephemeral: deploy tx	285	285	27186027698196608
+2026-01-25	4 ephemeral: via contract call	457	335	13587620878903359421
+2026-01-25	5 existing contract, other	4	4	0
+2026-01-26	2 XEN Torrent proxies	35	1	0
+2026-01-26	3 ephemeral: deploy tx	285	285	18195102065383576
+2026-01-26	4 ephemeral: via contract call	1308	772	26441208797281806663
+2026-01-26	5 existing contract, other	6	6	0
+2026-01-27	2 XEN Torrent proxies	128	1	0
+2026-01-27	3 ephemeral: deploy tx	290	290	31950764925642026
+2026-01-27	4 ephemeral: via contract call	940	929	119313730223336973600
+2026-01-27	5 existing contract, other	8	8	0
+2026-01-28	2 XEN Torrent proxies	129	2	0
+2026-01-28	3 ephemeral: deploy tx	466	466	9812458939209270
+2026-01-28	4 ephemeral: via contract call	1043	1018	22474736947225289979
+2026-01-28	5 existing contract, other	2	2	0
+2026-01-29	3 ephemeral: deploy tx	561	462	13302465670516008
+2026-01-29	4 ephemeral: via contract call	1724	1095	60661078409218950989
+2026-01-30	1 builder payment	1	1	669715486756246178
+2026-01-30	2 XEN Torrent proxies	128	1	0
+2026-01-30	3 ephemeral: deploy tx	145	145	16815183693079300
+2026-01-30	4 ephemeral: via contract call	1223	1197	48744032570620199455
+2026-01-31	1 builder payment	3	3	4988952696436106865
+2026-01-31	2 XEN Torrent proxies	3072	38	0
+2026-01-31	3 ephemeral: deploy tx	86	84	590848219701870274
+2026-01-31	4 ephemeral: via contract call	709	678	15976034677965442029
+2026-01-31	5 existing contract, other	3	3	0
+2026-02-01	2 XEN Torrent proxies	2331	20	0
+2026-02-01	3 ephemeral: deploy tx	167	167	29873672386452421
+2026-02-01	4 ephemeral: via contract call	450	418	9225129385844076463
+2026-02-01	5 existing contract, other	4	4	0
+2026-02-02	1 builder payment	2	2	464539132404735533
+2026-02-02	2 XEN Torrent proxies	537	5	0
+2026-02-02	3 ephemeral: deploy tx	54	53	304859323233842037
+2026-02-02	4 ephemeral: via contract call	1021	991	36164164955065771604
+2026-02-02	5 existing contract, other	1	1	0
+2026-02-03	1 builder payment	2	2	6261515116169661557
+2026-02-03	2 XEN Torrent proxies	1024	8	0
+2026-02-03	3 ephemeral: deploy tx	142	142	275909670177096414
+2026-02-03	4 ephemeral: via contract call	1093	1077	29951121990047266317
+2026-02-03	5 existing contract, other	5	5	0
+2026-02-04	1 builder payment	1	1	67923427593731540
+2026-02-04	2 XEN Torrent proxies	1704	18	0
+2026-02-04	3 ephemeral: deploy tx	148	148	160324021648278
+2026-02-04	4 ephemeral: via contract call	878	847	48898709985531519922
+2026-02-04	5 existing contract, other	1	1	0
+2026-02-05	1 builder payment	6	6	4436206520064708807
+2026-02-05	2 XEN Torrent proxies	15	1	0
+2026-02-05	3 ephemeral: deploy tx	143	143	302808108140826
+2026-02-05	4 ephemeral: via contract call	1387	943	42847884085689508203
+2026-02-05	5 existing contract, other	4	3	0
+2026-02-06	1 builder payment	2	2	1859874481107224132
+2026-02-06	2 XEN Torrent proxies	30	1	0
+2026-02-06	3 ephemeral: deploy tx	146	131	1199999999999999780
+2026-02-06	4 ephemeral: via contract call	993	959	28647827273192826719
+2026-02-06	5 existing contract, other	4	4	0
+2026-02-07	1 builder payment	1	1	5849023753182686
+2026-02-07	2 XEN Torrent proxies	2178	22	0
+2026-02-07	3 ephemeral: deploy tx	234	234	4000000000000000
+2026-02-07	4 ephemeral: via contract call	833	696	12783572363950145946
+2026-02-07	5 existing contract, other	4	4	0
+2026-02-08	2 XEN Torrent proxies	5260	42	0
+2026-02-08	3 ephemeral: deploy tx	277	277	0
+2026-02-08	4 ephemeral: via contract call	408	391	22347289400033152407
+2026-02-08	5 existing contract, other	13	13	0
+2026-02-09	1 builder payment	1	1	8732421536180634
+2026-02-09	2 XEN Torrent proxies	848	14	0
+2026-02-09	3 ephemeral: deploy tx	289	289	222390900730773808
+2026-02-09	4 ephemeral: via contract call	784	768	16834679562088084391
+2026-02-09	5 existing contract, other	5	5	1561982241211085
+2026-02-10	3 ephemeral: deploy tx	270	270	380020967976966396
+2026-02-10	4 ephemeral: via contract call	1200	1030	18669798851290756421
+2026-02-11	3 ephemeral: deploy tx	398	398	0
+2026-02-11	4 ephemeral: via contract call	911	887	23493867630801144013
+2026-02-11	5 existing contract, other	10	9	17500000000000000
+2026-02-12	1 builder payment	4	4	883433725309664754
+2026-02-12	2 XEN Torrent proxies	128	1	0
+2026-02-12	3 ephemeral: deploy tx	438	438	293073388064346839
+2026-02-12	4 ephemeral: via contract call	1157	1040	27497669202497603324
+2026-02-12	5 existing contract, other	2	2	0
+2026-02-13	1 builder payment	2	2	906531684275598945
+2026-02-13	2 XEN Torrent proxies	512	4	0
+2026-02-13	3 ephemeral: deploy tx	230	230	506931569295800000
+2026-02-13	4 ephemeral: via contract call	1038	1010	20102452521093229630
+2026-02-13	5 existing contract, other	6	6	1000000000000000
+2026-02-14	1 builder payment	1	1	5252837198593682
+2026-02-14	2 XEN Torrent proxies	4424	38	0
+2026-02-14	3 ephemeral: deploy tx	513	512	30588784844424990
+2026-02-14	4 ephemeral: via contract call	862	536	20912445312500664209
+2026-02-14	5 existing contract, other	4	4	0
+2026-02-15	1 builder payment	2	2	3521640293796505972
+2026-02-15	2 XEN Torrent proxies	11737	119	0
+2026-02-15	3 ephemeral: deploy tx	565	564	186464645891190796
+2026-02-15	4 ephemeral: via contract call	374	359	7253522239938662208
+2026-02-15	5 existing contract, other	4	4	0
+2026-02-16	1 builder payment	1	1	35162428851233506
+2026-02-16	2 XEN Torrent proxies	356	12	0
+2026-02-16	3 ephemeral: deploy tx	400	400	9481038062283414
+2026-02-16	4 ephemeral: via contract call	750	730	40057409254009112046
+2026-02-16	5 existing contract, other	2	2	0
+2026-02-17	1 builder payment	1	1	91797796303679891
+2026-02-17	2 XEN Torrent proxies	40	4	0
+2026-02-17	3 ephemeral: deploy tx	511	511	1025043715443145764
+2026-02-17	4 ephemeral: via contract call	1008	993	25187264968540939152
+2026-02-17	5 existing contract, other	3	3	0
+2026-02-18	1 builder payment	2	2	158053320485947002
+2026-02-18	2 XEN Torrent proxies	107	9	0
+2026-02-18	3 ephemeral: deploy tx	532	451	786838256396215280
+2026-02-18	4 ephemeral: via contract call	1168	848	20100255252149844830
+2026-02-18	5 existing contract, other	8	7	0
+2026-02-19	1 builder payment	8	8	3430588748271150998
+2026-02-19	3 ephemeral: deploy tx	431	372	0
+2026-02-19	4 ephemeral: via contract call	739	728	34854565803442379191
+2026-02-19	5 existing contract, other	2	2	0
+2026-02-20	2 XEN Torrent proxies	2072	19	0
+2026-02-20	3 ephemeral: deploy tx	282	282	1200000000000000
+2026-02-20	4 ephemeral: via contract call	644	627	23855374693720425624
+2026-02-20	5 existing contract, other	1	1	0
+2026-02-21	2 XEN Torrent proxies	13712	112	0
+2026-02-21	3 ephemeral: deploy tx	237	237	3639265151552
+2026-02-21	4 ephemeral: via contract call	516	403	278755965717204790137
+2026-02-21	5 existing contract, other	3	3	0
+2026-02-22	2 XEN Torrent proxies	5181	44	0
+2026-02-22	3 ephemeral: deploy tx	74	73	14764151584818134668
+2026-02-22	4 ephemeral: via contract call	300	284	21269441147645199107
+2026-02-22	5 existing contract, other	7	7	265163181279791110
+2026-02-23	2 XEN Torrent proxies	20	2	0
+2026-02-23	3 ephemeral: deploy tx	91	91	23900570311049300
+2026-02-23	4 ephemeral: via contract call	658	640	52078443202713626017
+2026-02-23	5 existing contract, other	13	13	0
+2026-02-24	2 XEN Torrent proxies	384	3	0
+2026-02-24	3 ephemeral: deploy tx	331	331	15963052424116194
+2026-02-24	4 ephemeral: via contract call	827	806	83181199040083186976
+2026-02-24	5 existing contract, other	20	20	0
+2026-02-25	2 XEN Torrent proxies	24	2	0
+2026-02-25	3 ephemeral: deploy tx	194	194	0
+2026-02-25	4 ephemeral: via contract call	787	773	71898537771251120278800
+2026-02-25	5 existing contract, other	3	3	39267584006777777777
+2026-02-26	1 builder payment	1	1	64773487356515621
+2026-02-26	2 XEN Torrent proxies	194	3	0
+2026-02-26	3 ephemeral: deploy tx	337	337	64755643906902241
+2026-02-26	4 ephemeral: via contract call	739	716	35614640333349899967
+2026-02-26	5 existing contract, other	7	7	0
+2026-02-27	2 XEN Torrent proxies	2048	16	0
+2026-02-27	3 ephemeral: deploy tx	382	333	9788612519192
+2026-02-27	4 ephemeral: via contract call	745	726	43614449296312119763
+2026-02-27	5 existing contract, other	6	5	0
+2026-02-28	2 XEN Torrent proxies	8466	70	0
+2026-02-28	3 ephemeral: deploy tx	630	630	3215851210856870
+2026-02-28	4 ephemeral: via contract call	475	437	31611507929459122970
+2026-02-28	5 existing contract, other	1	1	0
+2026-03-01	1 builder payment	2	2	282758296681161058
+2026-03-01	2 XEN Torrent proxies	4542	42	0
+2026-03-01	3 ephemeral: deploy tx	1437	855	323693982502219198
+2026-03-01	4 ephemeral: via contract call	504	492	17358113744865141014
+2026-03-01	5 existing contract, other	4	4	0
+2026-03-02	2 XEN Torrent proxies	336	8	0
+2026-03-02	3 ephemeral: deploy tx	660	660	482857065888728
+2026-03-02	4 ephemeral: via contract call	882	865	37204128920109293190
+2026-03-02	5 existing contract, other	4	4	0
+2026-03-03	2 XEN Torrent proxies	712	6	0
+2026-03-03	3 ephemeral: deploy tx	499	499	0
+2026-03-03	4 ephemeral: via contract call	961	935	31369580884731778644
+2026-03-03	5 existing contract, other	3	3	0
+2026-03-04	2 XEN Torrent proxies	456	4	0
+2026-03-04	3 ephemeral: deploy tx	311	213	23713162114800
+2026-03-04	4 ephemeral: via contract call	907	889	43171305580039943187
+2026-03-04	5 existing contract, other	8	8	2000000000000000
+2026-03-05	1 builder payment	3	3	1112406957169131271
+2026-03-05	2 XEN Torrent proxies	22	2	0
+2026-03-05	3 ephemeral: deploy tx	522	522	0
+2026-03-05	4 ephemeral: via contract call	748	725	40379047964737152761
+2026-03-06	1 builder payment	1	1	1022766259755332738
+2026-03-06	2 XEN Torrent proxies	1756	19	0
+2026-03-06	3 ephemeral: deploy tx	432	423	45900876987406
+2026-03-06	4 ephemeral: via contract call	763	731	40231024616888729016
+2026-03-06	5 existing contract, other	1	1	0
+2026-03-07	2 XEN Torrent proxies	16068	130	0
+2026-03-07	3 ephemeral: deploy tx	918	701	3390672154044
+2026-03-07	4 ephemeral: via contract call	391	379	10200418965732509242
+2026-03-08	2 XEN Torrent proxies	9215	91	0
+2026-03-08	3 ephemeral: deploy tx	298	248	617608658043470924
+2026-03-08	4 ephemeral: via contract call	455	341	14207118091410103360
+2026-03-08	5 existing contract, other	1	1	0
+2026-03-09	2 XEN Torrent proxies	1324	13	0
+2026-03-09	3 ephemeral: deploy tx	235	234	5000000000000000
+2026-03-09	4 ephemeral: via contract call	798	789	22204455289868095240
+2026-03-09	5 existing contract, other	6	6	900000000000000
+2026-03-10	2 XEN Torrent proxies	128	1	0
+2026-03-10	3 ephemeral: deploy tx	190	190	267325587134741
+2026-03-10	4 ephemeral: via contract call	781	772	41057949032087016197
+2026-03-10	5 existing contract, other	2	2	0
+2026-03-11	1 builder payment	1	1	99168070065664748
+2026-03-11	2 XEN Torrent proxies	1940	16	0
+2026-03-11	3 ephemeral: deploy tx	268	267	0
+2026-03-11	4 ephemeral: via contract call	678	666	50005559920975471602
+2026-03-12	2 XEN Torrent proxies	1792	14	0
+2026-03-12	3 ephemeral: deploy tx	433	433	300660602933588699
+2026-03-12	4 ephemeral: via contract call	707	688	32553789342346680458
+2026-03-12	5 existing contract, other	7	7	31000000000000000
+2026-03-13	1 builder payment	1	1	579653488385583711
+2026-03-13	2 XEN Torrent proxies	7346	58	0
+2026-03-13	3 ephemeral: deploy tx	210	210	11041650123278871
+2026-03-13	4 ephemeral: via contract call	690	673	40421294540524973124
+2026-03-13	5 existing contract, other	3	3	0
+2026-03-14	2 XEN Torrent proxies	16163	132	0
+2026-03-14	3 ephemeral: deploy tx	311	311	331190000000000000
+2026-03-14	4 ephemeral: via contract call	525	362	11676210936195093289
+2026-03-14	5 existing contract, other	4	3	0
+2026-03-15	2 XEN Torrent proxies	5463	65	0
+2026-03-15	3 ephemeral: deploy tx	252	246	4026399922053136916
+2026-03-15	4 ephemeral: via contract call	355	336	11726047727488676517
+2026-03-15	5 existing contract, other	1	1	0
+2026-03-16	2 XEN Torrent proxies	416	4	0
+2026-03-16	3 ephemeral: deploy tx	109	109	399238178899316240
+2026-03-16	4 ephemeral: via contract call	806	777	51501237560666948222
+2026-03-16	5 existing contract, other	3	3	0
+2026-03-17	2 XEN Torrent proxies	153	3	0
+2026-03-17	3 ephemeral: deploy tx	200	200	4321930062815000
+2026-03-17	4 ephemeral: via contract call	742	732	52926016581345426042
+2026-03-17	5 existing contract, other	4	4	731560000000000
+2026-03-18	2 XEN Torrent proxies	183	3	0
+2026-03-18	3 ephemeral: deploy tx	84	83	0
+2026-03-18	4 ephemeral: via contract call	726	709	49183897798923473468
+2026-03-18	5 existing contract, other	1	1	0
+2026-03-19	3 ephemeral: deploy tx	153	153	0
+2026-03-19	4 ephemeral: via contract call	1075	1067	34985302034790715096
+2026-03-20	2 XEN Torrent proxies	328	8	0
+2026-03-20	3 ephemeral: deploy tx	331	331	1000000000000000
+2026-03-20	4 ephemeral: via contract call	718	695	35973301964843364381
+2026-03-20	5 existing contract, other	3	3	0
+2026-03-21	2 XEN Torrent proxies	19008	156	0
+2026-03-21	3 ephemeral: deploy tx	367	366	90684129780029620020
+2026-03-21	4 ephemeral: via contract call	432	322	13317363406263329373
+2026-03-21	5 existing contract, other	8	8	3801000000000000
+2026-03-22	1 builder payment	61	61	29411712405230018846
+2026-03-22	2 XEN Torrent proxies	12295	99	0
+2026-03-22	3 ephemeral: deploy tx	398	397	10986649857397533268
+2026-03-22	4 ephemeral: via contract call	307	285	24732758582604432351
+2026-03-22	5 existing contract, other	8	7	100000000000000
+2026-03-23	1 builder payment	4	4	2166579084461940023
+2026-03-23	2 XEN Torrent proxies	182	3	0
+2026-03-23	3 ephemeral: deploy tx	497	497	0
+2026-03-23	4 ephemeral: via contract call	890	879	56449632550250734464
+2026-03-23	5 existing contract, other	9	9	0
+2026-03-24	2 XEN Torrent proxies	84	6	0
+2026-03-24	3 ephemeral: deploy tx	298	298	0
+2026-03-24	4 ephemeral: via contract call	912	894	34268567450884944492
+2026-03-25	2 XEN Torrent proxies	161	17	0
+2026-03-25	3 ephemeral: deploy tx	326	326	149908775859958724
+2026-03-25	4 ephemeral: via contract call	797	782	58250848896193481085
+2026-03-25	5 existing contract, other	1	1	0
+2026-03-26	1 builder payment	1	1	196940484312072153
+2026-03-26	3 ephemeral: deploy tx	341	341	631680956641523909
+2026-03-26	4 ephemeral: via contract call	831	814	62205759331635560167
+2026-03-26	5 existing contract, other	3	3	140910845
+2026-03-27	2 XEN Torrent proxies	276	3	0
+2026-03-27	3 ephemeral: deploy tx	140	140	486434136545472318
+2026-03-27	4 ephemeral: via contract call	683	667	102384670760902856348
+2026-03-27	5 existing contract, other	1	1	0
+2026-03-28	1 builder payment	1	1	172951839352845371
+2026-03-28	2 XEN Torrent proxies	15460	126	0
+2026-03-28	3 ephemeral: deploy tx	145	144	224094960277600000
+2026-03-28	4 ephemeral: via contract call	417	398	25295268408871930289
+2026-03-28	5 existing contract, other	1	1	0
+2026-03-29	1 builder payment	1	1	5378213206409318
+2026-03-29	2 XEN Torrent proxies	13105	124	0
+2026-03-29	3 ephemeral: deploy tx	64	63	288963262138308130
+2026-03-29	4 ephemeral: via contract call	365	353	24049921420569781891
+2026-03-29	5 existing contract, other	4	4	0
+2026-03-30	2 XEN Torrent proxies	2608	22	0
+2026-03-30	3 ephemeral: deploy tx	66	66	111180193878085198
+2026-03-30	4 ephemeral: via contract call	759	751	62997735893893787394
+2026-03-30	5 existing contract, other	4	4	0
+2026-03-31	2 XEN Torrent proxies	1536	12	0
+2026-03-31	3 ephemeral: deploy tx	49	49	0
+2026-03-31	4 ephemeral: via contract call	836	831	59124675001333056260
+2026-03-31	5 existing contract, other	14	14	1000000306255388
+2026-04-01	3 ephemeral: deploy tx	133	120	440000000000000000
+2026-04-01	4 ephemeral: via contract call	914	899	42237239526861955785
+2026-04-01	5 existing contract, other	207	207	200000000000000000
+2026-04-02	3 ephemeral: deploy tx	249	249	3084646175352721
+2026-04-02	4 ephemeral: via contract call	1760	974	34285951618857314072
+2026-04-02	5 existing contract, other	24	24	0
+2026-04-03	2 XEN Torrent proxies	5012	42	0
+2026-04-03	3 ephemeral: deploy tx	177	176	1614937338579880443
+2026-04-03	4 ephemeral: via contract call	565	540	20537201907051120279
+2026-04-03	5 existing contract, other	26	26	0
+2026-04-04	2 XEN Torrent proxies	30044	245	0
+2026-04-04	3 ephemeral: deploy tx	42	42	0
+2026-04-04	4 ephemeral: via contract call	249	246	19306612685469493502
+2026-04-04	5 existing contract, other	37	37	100000000000000000
+2026-04-05	2 XEN Torrent proxies	20654	172	0
+2026-04-05	3 ephemeral: deploy tx	29	28	18880000000000000
+2026-04-05	4 ephemeral: via contract call	872	463	15804146844738090277
+2026-04-05	5 existing contract, other	1	1	100000000000000
+2026-04-06	2 XEN Torrent proxies	1264	13	0
+2026-04-06	3 ephemeral: deploy tx	38	38	1087048808860000
+2026-04-06	4 ephemeral: via contract call	899	809	29432870952666687489
+2026-04-06	5 existing contract, other	13	13	113758380000000000
+2026-04-07	2 XEN Torrent proxies	256	2	0
+2026-04-07	3 ephemeral: deploy tx	85	84	4808640503823777392
+2026-04-07	4 ephemeral: via contract call	905	897	22995109596671877006
+2026-04-07	5 existing contract, other	1	1	400000000000000
+2026-04-08	2 XEN Torrent proxies	276	4	0
+2026-04-08	3 ephemeral: deploy tx	7	7	179041840354908
+2026-04-08	4 ephemeral: via contract call	769	763	43433837318695940269
+2026-04-08	5 existing contract, other	7	4	0
+2026-04-09	2 XEN Torrent proxies	138	2	0
+2026-04-09	3 ephemeral: deploy tx	30	30	0
+2026-04-09	4 ephemeral: via contract call	698	692	30700641187786708208
+2026-04-09	5 existing contract, other	5	5	0
+2026-04-10	2 XEN Torrent proxies	3222	27	0
+2026-04-10	3 ephemeral: deploy tx	84	84	0
+2026-04-10	4 ephemeral: via contract call	587	574	57858461257336993441
+2026-04-10	5 existing contract, other	1	1	0
+2026-04-11	2 XEN Torrent proxies	39337	324	0
+2026-04-11	3 ephemeral: deploy tx	68	68	0
+2026-04-11	4 ephemeral: via contract call	323	311	16889116484221239576
+2026-04-11	5 existing contract, other	1	1	0
+2026-04-12	2 XEN Torrent proxies	2273	26	0
+2026-04-12	3 ephemeral: deploy tx	40	40	1213271740600000
+2026-04-12	4 ephemeral: via contract call	371	363	17134150817246443718
+2026-04-12	5 existing contract, other	3	3	0
+2026-04-13	2 XEN Torrent proxies	577	6	0
+2026-04-13	3 ephemeral: deploy tx	41	26	0
+2026-04-13	4 ephemeral: via contract call	787	674	19704578532445254892
+2026-04-13	5 existing contract, other	5	5	0
+2026-04-14	2 XEN Torrent proxies	110	2	0
+2026-04-14	3 ephemeral: deploy tx	39	39	2700000000000000
+2026-04-14	4 ephemeral: via contract call	689	683	58314782281443284913
+2026-04-15	2 XEN Torrent proxies	238	4	0
+2026-04-15	3 ephemeral: deploy tx	299	49	200000000000000
+2026-04-15	4 ephemeral: via contract call	741	733	45048269533421150975
+2026-04-15	5 existing contract, other	9	8	0
+2026-04-16	2 XEN Torrent proxies	85	2	0
+2026-04-16	3 ephemeral: deploy tx	14	12	1478650442863646442
+2026-04-16	4 ephemeral: via contract call	682	674	33136262745136562922
+2026-04-16	5 existing contract, other	4	4	0
+2026-04-17	2 XEN Torrent proxies	15	2	0
+2026-04-17	3 ephemeral: deploy tx	43	43	1619070420200000
+2026-04-17	4 ephemeral: via contract call	773	765	30715844844494808345
+2026-04-17	5 existing contract, other	20	20	0
+2026-04-18	2 XEN Torrent proxies	7167	62	0
+2026-04-18	3 ephemeral: deploy tx	34	34	0
+2026-04-18	4 ephemeral: via contract call	304	297	4942171296059989197
+2026-04-18	5 existing contract, other	9	8	0
+2026-04-19	1 builder payment	3	3	12176625550799367346
+2026-04-19	2 XEN Torrent proxies	33448	262	0
+2026-04-19	3 ephemeral: deploy tx	91	91	2269310593160202
+2026-04-19	4 ephemeral: via contract call	562	477	16657828176741394482
+2026-04-19	5 existing contract, other	18	18	1000000000000000
+2026-04-20	2 XEN Torrent proxies	7070	69	0
+2026-04-20	3 ephemeral: deploy tx	69	69	0
+2026-04-20	4 ephemeral: via contract call	838	679	41737496242080520654
+2026-04-20	5 existing contract, other	12	12	0
+2026-04-21	2 XEN Torrent proxies	10562	91	0
+2026-04-21	3 ephemeral: deploy tx	110	108	1368941645745271036
+2026-04-21	4 ephemeral: via contract call	1654	765	37862082975265356124
+2026-04-21	5 existing contract, other	12	12	100000000000000
+2026-04-22	2 XEN Torrent proxies	396	4	0
+2026-04-22	3 ephemeral: deploy tx	35	35	1000
+2026-04-22	4 ephemeral: via contract call	1094	947	103879709865245413980
+2026-04-22	5 existing contract, other	1	1	0
+2026-04-23	2 XEN Torrent proxies	3192	28	0
+2026-04-23	3 ephemeral: deploy tx	74	74	13567163303275721554
+2026-04-23	4 ephemeral: via contract call	1054	890	57662584645236432132
+2026-04-23	5 existing contract, other	5	5	0
+2026-04-24	1 builder payment	2	2	1621331359474279053
+2026-04-24	2 XEN Torrent proxies	9946	82	0
+2026-04-24	3 ephemeral: deploy tx	89	87	2746939288719411965
+2026-04-24	4 ephemeral: via contract call	1852	755	138936297352725848571
+2026-04-24	5 existing contract, other	16	16	9299999999999999
+2026-04-25	2 XEN Torrent proxies	38186	325	0
+2026-04-25	3 ephemeral: deploy tx	71	71	2649450241917170
+2026-04-25	4 ephemeral: via contract call	624	338	98042833307845647791
+2026-04-25	5 existing contract, other	7	7	0
+2026-04-26	2 XEN Torrent proxies	14866	154	0
+2026-04-26	3 ephemeral: deploy tx	65	65	1874041983112190545
+2026-04-26	4 ephemeral: via contract call	639	349	44388716334718544790
+2026-04-26	5 existing contract, other	11	11	0
+2026-04-27	2 XEN Torrent proxies	266	16	0
+2026-04-27	3 ephemeral: deploy tx	67	67	265920501543783114
+2026-04-27	4 ephemeral: via contract call	1004	742	95843179396253043264
+2026-04-27	5 existing contract, other	25	25	0
+2026-04-28	2 XEN Torrent proxies	2823	23	0
+2026-04-28	3 ephemeral: deploy tx	102	101	3995367895619239260
+2026-04-28	4 ephemeral: via contract call	833	806	89657040404813791442
+2026-04-28	5 existing contract, other	17	17	425000000000000000
+2026-04-29	2 XEN Torrent proxies	422	5	0
+2026-04-29	3 ephemeral: deploy tx	77	76	1003702404375378851
+2026-04-29	4 ephemeral: via contract call	836	835	179860410282591827595
+2026-04-29	5 existing contract, other	43	43	17500000000000000
+2026-04-30	2 XEN Torrent proxies	11402	90	0
+2026-04-30	3 ephemeral: deploy tx	71	69	173609414478977668
+2026-04-30	4 ephemeral: via contract call	1225	824	66359551482343016948
+2026-04-30	5 existing contract, other	16	16	34000000000000000
+2026-05-01	2 XEN Torrent proxies	15637	127	0
+2026-05-01	3 ephemeral: deploy tx	68	65	416238205769863634
+2026-05-01	4 ephemeral: via contract call	737	731	40616580293314193624
+2026-05-01	5 existing contract, other	9	9	37500000000000000
+2026-05-02	2 XEN Torrent proxies	19427	159	0
+2026-05-02	3 ephemeral: deploy tx	53	53	32824463008084
+2026-05-02	4 ephemeral: via contract call	467	262	7292694590127747348
+2026-05-02	5 existing contract, other	25	25	52500000000000000
+2026-05-03	2 XEN Torrent proxies	8531	83	0
+2026-05-03	3 ephemeral: deploy tx	129	129	1582260164226966
+2026-05-03	4 ephemeral: via contract call	390	327	16446957070737964744
+2026-05-03	5 existing contract, other	23	23	48500000000000000
+2026-05-04	1 builder payment	2	2	0
+2026-05-04	2 XEN Torrent proxies	155	2	0
+2026-05-04	3 ephemeral: deploy tx	122	122	474592277297390410
+2026-05-04	4 ephemeral: via contract call	948	837	23524718916850697059
+2026-05-04	5 existing contract, other	68	68	36665559611665244
+2026-05-05	1 builder payment	1	1	221832920336320947
+2026-05-05	2 XEN Torrent proxies	336	10	0
+2026-05-05	3 ephemeral: deploy tx	152	152	416698652432682827
+2026-05-05	4 ephemeral: via contract call	881	765	29265759522827792237
+2026-05-05	5 existing contract, other	24	23	85500000000000000
+2026-05-06	1 builder payment	6	6	1242982182865645971
+2026-05-06	2 XEN Torrent proxies	3	1	0
+2026-05-06	3 ephemeral: deploy tx	146	146	382750774486000000
+2026-05-06	4 ephemeral: via contract call	909	796	29353828611307164341
+2026-05-06	5 existing contract, other	22	22	57501114559383135
+2026-05-07	1 builder payment	11	11	677582964805384293
+2026-05-07	2 XEN Torrent proxies	120	3	0
+2026-05-07	3 ephemeral: deploy tx	251	250	0
+2026-05-07	4 ephemeral: via contract call	891	728	36928222463974733686
+2026-05-07	5 existing contract, other	12	12	38500000000000000
+2026-05-08	1 builder payment	27	27	2658748190593509173
+2026-05-08	2 XEN Torrent proxies	3526	29	0
+2026-05-08	3 ephemeral: deploy tx	120	119	100000000000000
+2026-05-08	4 ephemeral: via contract call	707	597	103297709386834188799
+2026-05-08	5 existing contract, other	10	10	56500000000000000
+2026-05-09	1 builder payment	1	1	160209145822431492
+2026-05-09	2 XEN Torrent proxies	36723	305	0
+2026-05-09	3 ephemeral: deploy tx	107	105	929939184806337784
+2026-05-09	4 ephemeral: via contract call	469	263	10540658645815413745
+2026-05-09	5 existing contract, other	3	3	5000000000000000
+2026-05-10	1 builder payment	6	6	867645079419930967
+2026-05-10	2 XEN Torrent proxies	12438	100	0
+2026-05-10	3 ephemeral: deploy tx	141	141	3552432898221912
+2026-05-10	4 ephemeral: via contract call	586	427	22889583960664564047
+2026-05-10	5 existing contract, other	9	9	534547022116443
+2026-05-11	1 builder payment	10	10	2121311788177614316
+2026-05-11	2 XEN Torrent proxies	4063	34	0
+2026-05-11	3 ephemeral: deploy tx	139	139	1
+2026-05-11	4 ephemeral: via contract call	931	812	31087855582791803788
+2026-05-11	5 existing contract, other	7	7	23155313555825
+2026-05-12	1 builder payment	1	1	56884915800991074
+2026-05-12	2 XEN Torrent proxies	384	3	0
+2026-05-12	3 ephemeral: deploy tx	244	244	5092826954308950
+2026-05-12	4 ephemeral: via contract call	1224	1138	228739917994794014990
+2026-05-12	5 existing contract, other	29	29	3865939379382000
+2026-05-13	1 builder payment	3	3	178406573158891087
+2026-05-13	2 XEN Torrent proxies	2580	22	0
+2026-05-13	3 ephemeral: deploy tx	203	203	315306156557947240
+2026-05-13	4 ephemeral: via contract call	1158	885	142811407485976444787
+2026-05-13	5 existing contract, other	47	47	110173869139820948
+2026-05-14	1 builder payment	1	1	11271430748641333
+2026-05-14	2 XEN Torrent proxies	258	5	0
+2026-05-14	3 ephemeral: deploy tx	179	179	511334187415532000
+2026-05-14	4 ephemeral: via contract call	953	820	105008311483785104338
+2026-05-14	5 existing contract, other	29	29	100000000000000
+2026-05-15	1 builder payment	3	3	102888014739720982
+2026-05-15	2 XEN Torrent proxies	14950	120	0
+2026-05-15	3 ephemeral: deploy tx	174	174	4765242483400047
+2026-05-15	4 ephemeral: via contract call	909	856	39457600732442213468
+2026-05-15	5 existing contract, other	50	50	150000000000000
+2026-05-16	1 builder payment	1	1	20377844622116988
+2026-05-16	2 XEN Torrent proxies	33174	387	0
+2026-05-16	3 ephemeral: deploy tx	150	150	10476604847600
+2026-05-16	4 ephemeral: via contract call	430	328	24560155813788141251
+2026-05-16	5 existing contract, other	6	4	0
+2026-05-17	1 builder payment	2	2	10200146712086303281
+2026-05-17	2 XEN Torrent proxies	23536	267	0
+2026-05-17	3 ephemeral: deploy tx	1123	150	179252070360947277
+2026-05-17	4 ephemeral: via contract call	396	391	27382889789726249633
+2026-05-17	5 existing contract, other	46	46	0
+2026-05-18	1 builder payment	1	1	7209249938385311
+2026-05-18	2 XEN Torrent proxies	4642	41	0
+2026-05-18	3 ephemeral: deploy tx	192	170	11583895265740
+2026-05-18	4 ephemeral: via contract call	1097	973	139886027976524038039
+2026-05-18	5 existing contract, other	17	9	0
+2026-05-19	1 builder payment	2	2	701587820616779488
+2026-05-19	2 XEN Torrent proxies	4708	38	0
+2026-05-19	3 ephemeral: deploy tx	305	118	77866742430207134
+2026-05-19	4 ephemeral: via contract call	17929	1255	50009825220057005491
+2026-05-19	5 existing contract, other	71	70	100221819765375006
+2026-05-20	2 XEN Torrent proxies	4095	34	0
+2026-05-20	3 ephemeral: deploy tx	737	126	858906046835718
+2026-05-20	4 ephemeral: via contract call	761	751	53756808243913875643
+2026-05-20	5 existing contract, other	58	58	77900584385831
+2026-05-21	1 builder payment	1	1	14260218795303943
+2026-05-21	2 XEN Torrent proxies	8701	75	0
+2026-05-21	3 ephemeral: deploy tx	516	108	281718593551740205
+2026-05-21	4 ephemeral: via contract call	1230	734	48424472921600373324
+2026-05-21	5 existing contract, other	12	12	10765995872560
+2026-05-22	1 builder payment	2	2	68672727895461855
+2026-05-22	2 XEN Torrent proxies	27303	230	0
+2026-05-22	3 ephemeral: deploy tx	615	177	168819843109858
+2026-05-22	4 ephemeral: via contract call	679	580	31743774422150222676
+2026-05-22	5 existing contract, other	2	2	120000000000000
+2026-05-23	1 builder payment	1	1	26104048137968787
+2026-05-23	2 XEN Torrent proxies	53810	461	0
+2026-05-23	3 ephemeral: deploy tx	203	104	112417416718032
+2026-05-23	4 ephemeral: via contract call	245	245	7803437593188200413
+2026-05-23	5 existing contract, other	16	16	10778723411587
+2026-05-24	1 builder payment	3	3	560240455384164991
+2026-05-24	2 XEN Torrent proxies	39101	384	0
+2026-05-24	3 ephemeral: deploy tx	356	155	195160648377597247
+2026-05-24	4 ephemeral: via contract call	457	456	28345315872813249336
+2026-05-24	5 existing contract, other	9	9	14190997206302940000
+2026-05-25	1 builder payment	1	1	17476585173843557
+2026-05-25	2 XEN Torrent proxies	5461	54	0
+2026-05-25	3 ephemeral: deploy tx	360	214	3410000000000000
+2026-05-25	4 ephemeral: via contract call	616	616	43561590519671235522
+2026-05-25	5 existing contract, other	93	93	29542853736753540000
+2026-05-26	1 builder payment	5	5	232887593331888286
+2026-05-26	2 XEN Torrent proxies	3026	54	0
+2026-05-26	3 ephemeral: deploy tx	958	176	200000000000000
+2026-05-26	4 ephemeral: via contract call	799	799	1726028739767962420213
+2026-05-26	5 existing contract, other	14	14	400000000000000
+2026-05-27	1 builder payment	1	1	9192120769706020
+2026-05-27	2 XEN Torrent proxies	3147	35	0
+2026-05-27	3 ephemeral: deploy tx	359	209	9476378644610000
+2026-05-27	4 ephemeral: via contract call	835	835	85398521295124043461
+2026-05-27	5 existing contract, other	11	11	2749372645000000000
+2026-05-28	1 builder payment	1	1	5389080645923967
+2026-05-28	2 XEN Torrent proxies	1303	29	0
+2026-05-28	3 ephemeral: deploy tx	425	194	265827603771480000
+2026-05-28	4 ephemeral: via contract call	1043	1030	138336206255949469786
+2026-05-28	5 existing contract, other	1	1	0
+2026-05-29	1 builder payment	1	1	30364986253909603
+2026-05-29	2 XEN Torrent proxies	5425	48	0
+2026-05-29	3 ephemeral: deploy tx	434	168	150000000000000
+2026-05-29	4 ephemeral: via contract call	731	728	29764285772033440725
+2026-05-29	5 existing contract, other	84	84	100000000000000
+2026-05-30	2 XEN Torrent proxies	41029	351	0
+2026-05-30	3 ephemeral: deploy tx	358	300	0
+2026-05-30	4 ephemeral: via contract call	297	295	21745663444241179239
+2026-05-30	5 existing contract, other	105	105	0
+2026-05-31	1 builder payment	2	2	28792658468433448
+2026-05-31	2 XEN Torrent proxies	33383	298	0
+2026-05-31	3 ephemeral: deploy tx	1333	412	468624271650000
+2026-05-31	4 ephemeral: via contract call	498	399	18771130937544432491
+2026-05-31	5 existing contract, other	71	71	147919797944429
+2026-06-01	1 builder payment	1	1	8521285901511055
+2026-06-01	2 XEN Torrent proxies	20544	166	0
+2026-06-01	3 ephemeral: deploy tx	341	296	799272462920850000
+2026-06-01	4 ephemeral: via contract call	866	788	36069426838940161528
+2026-06-01	5 existing contract, other	5	5	0
+2026-06-02	1 builder payment	8	8	2853136394306517014
+2026-06-02	2 XEN Torrent proxies	3516	34	0
+2026-06-02	3 ephemeral: deploy tx	435	301	228644657422875392
+2026-06-02	4 ephemeral: via contract call	968	831	28776743800603239473
+2026-06-02	5 existing contract, other	12	12	1225789293252264
+2026-06-03	1 builder payment	3	3	3487850126553852937
+2026-06-03	2 XEN Torrent proxies	5935	50	0
+2026-06-03	3 ephemeral: deploy tx	152	150	126348541532621858
+2026-06-03	4 ephemeral: via contract call	1077	779	23769535374578453049
+2026-06-04	2 XEN Torrent proxies	7641	63	0
+2026-06-04	3 ephemeral: deploy tx	227	227	153366285760920000
+2026-06-04	4 ephemeral: via contract call	770	735	27046878259772620039
+2026-06-04	5 existing contract, other	14	14	78002426864180
+2026-06-05	1 builder payment	6	6	54910364200943011941
+2026-06-05	2 XEN Torrent proxies	10615	85	0
+2026-06-05	3 ephemeral: deploy tx	587	173	21020616120654000
+2026-06-05	4 ephemeral: via contract call	1310	842	64184701282707742476
+2026-06-05	5 existing contract, other	41	41	134531913220204
+2026-06-06	1 builder payment	1	1	2979100890456895416
+2026-06-06	2 XEN Torrent proxies	36269	321	0
+2026-06-06	3 ephemeral: deploy tx	786	385	0
+2026-06-06	4 ephemeral: via contract call	826	381	37985973801337455968
+2026-06-06	5 existing contract, other	264	264	585726108727204
+2026-06-07	2 XEN Torrent proxies	32153	278	0
+2026-06-07	3 ephemeral: deploy tx	316	307	917696359396000
+2026-06-07	4 ephemeral: via contract call	1357	492	30675184369210440618
+2026-06-07	5 existing contract, other	199	199	424240658726663
+2026-06-08	2 XEN Torrent proxies	21387	172	0
+2026-06-08	3 ephemeral: deploy tx	415	297	197951930182120884
+2026-06-08	4 ephemeral: via contract call	944	765	26945486564834754517
+2026-06-08	5 existing contract, other	188	188	207033442555255
+2026-06-09	2 XEN Torrent proxies	1929	17	0
+2026-06-09	3 ephemeral: deploy tx	465	452	5885690829738267295
+2026-06-09	4 ephemeral: via contract call	1404	822	31520162090952976085
+2026-06-09	5 existing contract, other	2	2	0
+2026-06-10	2 XEN Torrent proxies	1543	18	0
+2026-06-10	3 ephemeral: deploy tx	968	465	4
+2026-06-10	4 ephemeral: via contract call	1444	1129	93804790618954158528
+2026-06-10	5 existing contract, other	24	24	118853629528086
+2026-06-11	1 builder payment	2	2	5924730940064546074
+2026-06-11	2 XEN Torrent proxies	782	9	0
+2026-06-11	3 ephemeral: deploy tx	384	384	165029109309024881
+2026-06-11	4 ephemeral: via contract call	1385	921	56856024796564852546
+2026-06-11	5 existing contract, other	20	11	38728552132000
+2026-06-12	2 XEN Torrent proxies	11806	94	0
+2026-06-12	3 ephemeral: deploy tx	391	387	8064006021600000
+2026-06-12	4 ephemeral: via contract call	1549	792	82013864518351371813
+2026-06-12	5 existing contract, other	52	52	394852995258769
+2026-06-13	2 XEN Torrent proxies	37890	324	0
+2026-06-13	3 ephemeral: deploy tx	625	576	16527585752000000
+2026-06-13	4 ephemeral: via contract call	1189	376	91798757060360118870
+2026-06-13	5 existing contract, other	11	11	3014503350277917
+2026-06-14	2 XEN Torrent proxies	38697	328	0
+2026-06-14	3 ephemeral: deploy tx	1603	518	4348990542000000
+2026-06-14	4 ephemeral: via contract call	1310	506	100895613208902240273
+2026-06-14	5 existing contract, other	10	10	8079692041686
+2026-06-15	2 XEN Torrent proxies	5849	51	0
+2026-06-15	3 ephemeral: deploy tx	592	529	138126977610342354145
+2026-06-15	4 ephemeral: via contract call	1500	722	57198886738064825179
+2026-06-15	5 existing contract, other	33	33	26263708799477
+2026-06-16	2 XEN Torrent proxies	2051	21	0
+2026-06-16	3 ephemeral: deploy tx	1044	965	455190140082969286256
+2026-06-16	4 ephemeral: via contract call	1176	669	71508725868146648778
+2026-06-16	5 existing contract, other	3	3	0
+2026-06-17	2 XEN Torrent proxies	9610	79	0
+2026-06-17	3 ephemeral: deploy tx	1293	945	445043897350521536557
+2026-06-17	4 ephemeral: via contract call	1310	821	84325571116704202704
+2026-06-17	5 existing contract, other	130	130	0
+2026-06-18	2 XEN Torrent proxies	9900	81	0
+2026-06-18	3 ephemeral: deploy tx	792	758	349096402754114495447
+2026-06-18	4 ephemeral: via contract call	1541	825	71241253790252771769
+2026-06-18	5 existing contract, other	3	3	1000000000000000
+2026-06-19	2 XEN Torrent proxies	17452	141	0
+2026-06-19	3 ephemeral: deploy tx	1177	817	372048553558450096603
+2026-06-19	4 ephemeral: via contract call	1796	648	33305224876830010657
+2026-06-19	5 existing contract, other	41	41	55053955847741
+2026-06-20	2 XEN Torrent proxies	40597	347	0
+2026-06-20	3 ephemeral: deploy tx	1803	863	314453687467612090564
+2026-06-20	4 ephemeral: via contract call	1429	391	13815181437240014790
+2026-06-21	2 XEN Torrent proxies	25036	233	0
+2026-06-21	3 ephemeral: deploy tx	841	799	277979150331106623241
+2026-06-21	4 ephemeral: via contract call	2044	453	28532054164773187482
+2026-06-21	5 existing contract, other	40	40	500178005702676130
+2026-06-22	2 XEN Torrent proxies	32928	269	0
+2026-06-22	3 ephemeral: deploy tx	1081	1038	466094693858137558280
+2026-06-22	4 ephemeral: via contract call	2262	799	30400520381525503188
+2026-06-22	5 existing contract, other	68	68	154129050955608
+2026-06-23	1 builder payment	2	2	111227972751919856
+2026-06-23	2 XEN Torrent proxies	5030	46	0
+2026-06-23	3 ephemeral: deploy tx	1170	946	484311890997628608923
+2026-06-23	4 ephemeral: via contract call	2010	806	42819319123105994133
+2026-06-23	5 existing contract, other	21	21	58255684846316
+2026-06-24	1 builder payment	4	4	531929375539876703
+2026-06-24	2 XEN Torrent proxies	5740	49	0
+2026-06-24	3 ephemeral: deploy tx	1579	1163	555793560174743404279
+2026-06-24	4 ephemeral: via contract call	1900	978	54868330516524277324
+2026-06-24	5 existing contract, other	16	16	398956418980684
+2026-06-25	1 builder payment	15	15	16918862391468505133
+2026-06-25	2 XEN Torrent proxies	2624	25	0
+2026-06-25	3 ephemeral: deploy tx	1174	1086	494673065617469382924
+2026-06-25	4 ephemeral: via contract call	2006	859	34447405746604496842
+2026-06-25	5 existing contract, other	68	67	2345734742691088
+2026-06-26	1 builder payment	4	4	670911719289879448
+2026-06-26	2 XEN Torrent proxies	8650	70	0
+2026-06-26	3 ephemeral: deploy tx	1323	1054	463725922134949073440
+2026-06-26	4 ephemeral: via contract call	3234	719	54761938326491602705
+2026-06-26	5 existing contract, other	1	1	1000000000000000
+2026-06-27	1 builder payment	5	5	180866965547743612
+2026-06-27	2 XEN Torrent proxies	42764	357	0
+2026-06-27	3 ephemeral: deploy tx	1219	1113	356747175462398610732
+2026-06-27	4 ephemeral: via contract call	1363	317	9789172247810285220
+2026-06-27	5 existing contract, other	2	2	0
+2026-06-28	1 builder payment	5	5	46642806231269337
+2026-06-28	2 XEN Torrent proxies	63435	522	0
+2026-06-28	3 ephemeral: deploy tx	1793	1313	342493909915518499712
+2026-06-28	4 ephemeral: via contract call	3513	529	38867498137555853050
+2026-06-28	5 existing contract, other	110	110	2797134639186769196
+2026-06-29	1 builder payment	4	4	192679504325626439
+2026-06-29	2 XEN Torrent proxies	19777	158	0
+2026-06-29	3 ephemeral: deploy tx	1440	1339	388601973627348562408
+2026-06-29	4 ephemeral: via contract call	2577	1031	111028457384610563173
+2026-06-29	5 existing contract, other	3	3	0
+2026-06-30	1 builder payment	5	5	70375587948138121
+2026-06-30	2 XEN Torrent proxies	33111	268	0
+2026-06-30	3 ephemeral: deploy tx	719	515	26778368212828587640
+2026-06-30	4 ephemeral: via contract call	2354	926	47278439351184838863
+2026-07-01	1 builder payment	10	10	1615154632609230598
+2026-07-01	2 XEN Torrent proxies	19790	162	0
+2026-07-01	3 ephemeral: deploy tx	728	431	4623125358781599883
+2026-07-01	4 ephemeral: via contract call	1530	890	58042552463502629384
+2026-07-01	5 existing contract, other	3	3	3000000000000000
+2026-07-02	1 builder payment	39	39	3184814920445952722
+2026-07-02	2 XEN Torrent proxies	11572	93	0
+2026-07-02	3 ephemeral: deploy tx	577	528	3903970283123509584
+2026-07-02	4 ephemeral: via contract call	1723	778	34489023968897076905
+2026-07-02	5 existing contract, other	7	5	1381781971474821220
+2026-07-03	1 builder payment	4	4	67504517660905434
+2026-07-03	2 XEN Torrent proxies	63744	506	0
+2026-07-03	3 ephemeral: deploy tx	552	538	4394692539668044030
+2026-07-03	4 ephemeral: via contract call	2123	602	33940855720910309969
+2026-07-03	5 existing contract, other	1	1	0
+2026-07-04	1 builder payment	1	1	3223632056487350
+2026-07-04	2 XEN Torrent proxies	81599	658	0
+2026-07-04	3 ephemeral: deploy tx	904	904	4625773893782711361
+2026-07-04	4 ephemeral: via contract call	1527	370	54498644383138694792
+2026-07-04	5 existing contract, other	21	21	431957850811160
+2026-07-05	1 builder payment	4	4	110130062689082006
+2026-07-05	2 XEN Torrent proxies	60804	530	0
+2026-07-05	3 ephemeral: deploy tx	632	632	4231505619307685915
+2026-07-05	4 ephemeral: via contract call	1591	442	22919441456331878571
+2026-07-05	5 existing contract, other	45	45	896861776282762
+2026-07-06	1 builder payment	11	11	258542266935485239
+2026-07-06	2 XEN Torrent proxies	19533	156	0
+2026-07-06	3 ephemeral: deploy tx	546	545	4599106415776304957
+2026-07-06	4 ephemeral: via contract call	1878	821	56068702877999775209
+2026-07-06	5 existing contract, other	28	28	998400614485253
+2026-07-07	1 builder payment	10	10	615409972500556487
+2026-07-07	2 XEN Torrent proxies	8825	76	0
+2026-07-07	3 ephemeral: deploy tx	324	324	3266575066785117435
+2026-07-07	4 ephemeral: via contract call	1552	869	63097335918206298255
+2026-07-07	5 existing contract, other	48	48	1722534646152593
+2026-07-08	1 builder payment	12	12	1737140146842248449
+2026-07-08	2 XEN Torrent proxies	13061	105	0
+2026-07-08	3 ephemeral: deploy tx	141	141	3080920517764195932
+2026-07-08	4 ephemeral: via contract call	1455	884	55116060828711038105
+2026-07-08	5 existing contract, other	34	34	851658671456486
+2026-07-09	1 builder payment	15	15	3240075924879187750
+2026-07-09	2 XEN Torrent proxies	44270	349	0
+2026-07-09	3 ephemeral: deploy tx	119	119	5395857532533296735
+2026-07-09	4 ephemeral: via contract call	1787	1000	54851039796121968836
+2026-07-09	5 existing contract, other	31	31	544595095607457
+2026-07-10	1 builder payment	9	9	3809065351822236699
+2026-07-10	2 XEN Torrent proxies	17385	138	0
+2026-07-10	3 ephemeral: deploy tx	101	101	4004304498273026431
+2026-07-10	4 ephemeral: via contract call	741	625	60783529492203401207
+2026-07-10	5 existing contract, other	37	37	901291343177414
+2026-07-11	1 builder payment	23	23	478550144443598284
+2026-07-11	2 XEN Torrent proxies	37011	303	0
+2026-07-11	3 ephemeral: deploy tx	70	70	3630119163800208940
+2026-07-11	4 ephemeral: via contract call	326	275	26708318495555966659
+2026-07-11	5 existing contract, other	9758	308	66636591473653083094
+2026-07-12	1 builder payment	27	27	432819373245493500
+2026-07-12	2 XEN Torrent proxies	22573	200	0
+2026-07-12	3 ephemeral: deploy tx	110	110	4384466885157809236
+2026-07-12	4 ephemeral: via contract call	458	403	29606031374017942393
+2026-07-12	5 existing contract, other	68	68	952455790269208
+2026-07-13	1 builder payment	10	10	1573314535607630590
+2026-07-13	2 XEN Torrent proxies	11746	101	0
+2026-07-13	3 ephemeral: deploy tx	148	147	3674629564348658999
+2026-07-13	4 ephemeral: via contract call	912	859	47309105415008593139
+2026-07-13	5 existing contract, other	19	19	318314183439618
+2026-07-14	1 builder payment	7	7	771262516865499506
+2026-07-14	2 XEN Torrent proxies	10704	87	0
+2026-07-14	3 ephemeral: deploy tx	118	118	6537184747794485115
+2026-07-14	4 ephemeral: via contract call	1083	923	26065482652571686932
+2026-07-14	5 existing contract, other	36	36	756402314933922
+2026-07-15	1 builder payment	14	14	450128609440385034
+2026-07-15	2 XEN Torrent proxies	10117	84	0
+2026-07-15	3 ephemeral: deploy tx	72	72	3310333047893523834
+2026-07-15	4 ephemeral: via contract call	1120	992	51211812593200672132
+2026-07-15	5 existing contract, other	60	60	30513532243741482
+2026-07-16	1 builder payment	8	8	420235704441799403
+2026-07-16	2 XEN Torrent proxies	15413	130	0
+2026-07-16	3 ephemeral: deploy tx	175	175	4608875186991014502
+2026-07-16	4 ephemeral: via contract call	888	742	54762045498814696470
+2026-07-16	5 existing contract, other	124	124	1211655124973759
+2026-07-17	1 builder payment	8	8	437714169530920496
+2026-07-17	2 XEN Torrent proxies	26319	209	0
+2026-07-17	3 ephemeral: deploy tx	234	234	4037207169063043131
+2026-07-17	4 ephemeral: via contract call	1150	897	74988286834463083015
+2026-07-17	5 existing contract, other	101	101	3787481012805381
+2026-07-18	1 builder payment	5	5	194672327300938846
+2026-07-18	2 XEN Torrent proxies	24718	212	0
+2026-07-18	3 ephemeral: deploy tx	1375	1375	3081433290668713270
+2026-07-18	4 ephemeral: via contract call	955	710	35504545417168212564
+2026-07-18	5 existing contract, other	31	31	208558249167597
+2026-07-19	1 builder payment	9	9	212436076241222404
+2026-07-19	2 XEN Torrent proxies	13651	114	0
+2026-07-19	3 ephemeral: deploy tx	81	81	4840783525350583513
+2026-07-19	4 ephemeral: via contract call	1228	937	32617438777640344040
+2026-07-19	5 existing contract, other	2	2	0
+2026-07-20	1 builder payment	6	6	193790056398253565
+2026-07-20	2 XEN Torrent proxies	4066	35	0
+2026-07-20	3 ephemeral: deploy tx	107	91	2867683827688552667588
+2026-07-20	4 ephemeral: via contract call	1275	1106	37300826171213873312
+2026-07-21	1 builder payment	11	11	1064924790602309823
+2026-07-21	2 XEN Torrent proxies	3879	35	0
+2026-07-21	3 ephemeral: deploy tx	72	67	3316054643204868499
+2026-07-21	4 ephemeral: via contract call	1399	1302	42227796785395894765
+2026-07-21	5 existing contract, other	11	11	85565532797005
+2026-07-22	1 builder payment	16	16	647671947788686082
+2026-07-22	2 XEN Torrent proxies	1472	13	0
+2026-07-22	3 ephemeral: deploy tx	114	114	3886753719070401768
+2026-07-22	4 ephemeral: via contract call	948	904	47815120994730698423
+2026-07-22	5 existing contract, other	19	18	273241719382737
+2026-07-23	1 builder payment	13	13	503777877316367751
+2026-07-23	2 XEN Torrent proxies	4667	38	0
+2026-07-23	3 ephemeral: deploy tx	79	79	3564849429405856870
+2026-07-23	4 ephemeral: via contract call	1139	1079	56614706596365414059
+2026-07-23	5 existing contract, other	11	11	62429412366711
+2026-07-24	1 builder payment	16	16	2785521147342873123
+2026-07-24	2 XEN Torrent proxies	13397	107	0
+2026-07-24	3 ephemeral: deploy tx	102	102	2895132526978479630
+2026-07-24	4 ephemeral: via contract call	976	857	22953043070756125007
+2026-07-24	5 existing contract, other	3	3	444151233091155
+2026-07-25	1 builder payment	10	10	331329290865946937
+2026-07-25	2 XEN Torrent proxies	42347	350	0
+2026-07-25	3 ephemeral: deploy tx	94	79	304811929075691797121
+2026-07-25	4 ephemeral: via contract call	932	496	26079789416411230606
+2026-07-25	5 existing contract, other	21	21	632273966223373
+2026-07-26	1 builder payment	26	26	343857361473380820
+2026-07-26	2 XEN Torrent proxies	6297	55	0
+2026-07-26	3 ephemeral: deploy tx	90	89	2468124968277644710
+2026-07-26	4 ephemeral: via contract call	785	587	18749585294890524207
+2026-07-26	5 existing contract, other	15	15	278534714137108
+2026-07-27	1 builder payment	10	10	527681920369210940
+2026-07-27	2 XEN Torrent proxies	2809	25	0
+2026-07-27	3 ephemeral: deploy tx	76	74	2122274959690888942
+2026-07-27	4 ephemeral: via contract call	1116	1076	35775161642179902529
+2026-07-27	5 existing contract, other	32	32	498184179753932
+2026-07-28	1 builder payment	29	29	645413903827575423
+2026-07-28	2 XEN Torrent proxies	4141	33	0
+2026-07-28	3 ephemeral: deploy tx	155	155	414572428905095258
+2026-07-28	4 ephemeral: via contract call	1592	958	22855756763668451257
+2026-07-28	5 existing contract, other	19	19	5284299056051850
+2026-07-29	1 builder payment	12	12	784465114609621089
+2026-07-29	2 XEN Torrent proxies	7080	58	0
+2026-07-29	3 ephemeral: deploy tx	166	163	412767541242596360
+2026-07-29	4 ephemeral: via contract call	1128	1055	60044996574003424124
+2026-07-29	5 existing contract, other	1100	226	19459278575539977972
+2026-07-30	1 builder payment	8	8	1669088391980044382
+2026-07-30	2 XEN Torrent proxies	3235	28	0
+2026-07-30	3 ephemeral: deploy tx	156	156	442946151380411285
+2026-07-30	4 ephemeral: via contract call	1332	1139	27951947089622361841
+2026-07-30	5 existing contract, other	27	27	5636625122597990
+2026-07-31	1 builder payment	8	8	510223181401250774
+2026-07-31	2 XEN Torrent proxies	32190	261	0
+2026-07-31	3 ephemeral: deploy tx	175	175	957500102248743939
+2026-07-31	4 ephemeral: via contract call	1316	1216	41873553617572528745
+2026-07-31	5 existing contract, other	51	51	2846793903545112
+2026-08-01	1 builder payment	11	11	103445476570271766
+2026-08-01	2 XEN Torrent proxies	38877	326	0
+2026-08-01	3 ephemeral: deploy tx	31	31	561613266103387588
+2026-08-01	4 ephemeral: via contract call	1165	1000	37710851307826095592
+2026-08-01	5 existing contract, other	36	36	574063302260167
+2026-08-02	1 builder payment	5	5	78158074243690479
+2026-08-02	2 XEN Torrent proxies	16375	136	0
+2026-08-02	3 ephemeral: deploy tx	9	8	21352235877209777
+2026-08-02	4 ephemeral: via contract call	1032	885	36591945138204125169
+2026-08-02	5 existing contract, other	48	48	1429716953633097
+2026-08-03	1 builder payment	9	9	247843261300487924
+2026-08-03	2 XEN Torrent proxies	3087	25	0
+2026-08-03	3 ephemeral: deploy tx	22	22	188795261679311021
+2026-08-03	4 ephemeral: via contract call	1180	1037	40955695250940132049
+2026-08-03	5 existing contract, other	68	68	1221910498794546
+2026-08-04	1 builder payment	6	6	80003486322234866
+2026-08-04	2 XEN Torrent proxies	43186	340	0
+2026-08-04	3 ephemeral: deploy tx	21	21	89817889408086631
+2026-08-04	4 ephemeral: via contract call	1145	1021	52916546235042925221
+2026-08-04	5 existing contract, other	13	13	2622126233426702
+2026-08-05	1 builder payment	24	24	338466097618099510
+2026-08-05	2 XEN Torrent proxies	10662	88	0
+2026-08-05	3 ephemeral: deploy tx	6	6	184505297921551088
+2026-08-05	4 ephemeral: via contract call	1427	1234	59095784834926579158
+2026-08-05	5 existing contract, other	8	8	1000870689910452
+2026-08-06	1 builder payment	15	15	1121409492221216793
+2026-08-06	2 XEN Torrent proxies	23980	194	0
+2026-08-06	3 ephemeral: deploy tx	9	9	232703745323950494
+2026-08-06	4 ephemeral: via contract call	1132	1062	46573052291514701494
+2026-08-06	5 existing contract, other	8	8	587325490193111
+2026-08-07	1 builder payment	10	10	293707814283730480
+2026-08-07	2 XEN Torrent proxies	35382	285	0
+2026-08-07	3 ephemeral: deploy tx	29	29	85468979585824461
+2026-08-07	4 ephemeral: via contract call	1022	1009	74007455393851019879
+2026-08-07	5 existing contract, other	20	20	3772519955842244
+2026-08-08	1 builder payment	9	9	61185715826400189
+2026-08-08	2 XEN Torrent proxies	36414	303	0
+2026-08-08	3 ephemeral: deploy tx	40	26	31683340680374732
+2026-08-08	4 ephemeral: via contract call	713	459	22638973669118131221
+2026-08-08	5 existing contract, other	51	51	2300367260221596
+2026-08-09	1 builder payment	17	17	2357073045072830506
+2026-08-09	2 XEN Torrent proxies	16824	135	0
+2026-08-09	3 ephemeral: deploy tx	35	35	40911393055866623
+2026-08-09	4 ephemeral: via contract call	708	490	31950161053350322952
+2026-08-09	5 existing contract, other	57	57	1070843464504993
+2026-08-10	1 builder payment	10	10	980628472465564551
+2026-08-10	2 XEN Torrent proxies	6445	53	0
+2026-08-10	3 ephemeral: deploy tx	16	16	214744990299128752
+2026-08-10	4 ephemeral: via contract call	1195	1134	52377258965820562003
+2026-08-10	5 existing contract, other	21	21	770757006484152
+2026-08-11	1 builder payment	2878	2878	28800823576884505598
+2026-08-11	2 XEN Torrent proxies	7040	55	0
+2026-08-11	3 ephemeral: deploy tx	12	12	204170849052632673
+2026-08-11	4 ephemeral: via contract call	998	986	76360666016539738739
+2026-08-11	5 existing contract, other	17	17	2219372545667914
+2026-08-12	1 builder payment	5021	5021	41814773482769487576
+2026-08-12	2 XEN Torrent proxies	3147	29	0
+2026-08-12	3 ephemeral: deploy tx	9	9	98225014488373289
+2026-08-12	4 ephemeral: via contract call	1077	1044	44373594354589532308
+2026-08-12	5 existing contract, other	26	26	49988383291648611590
+2026-08-13	1 builder payment	4386	4386	38165241175242507315
+2026-08-13	2 XEN Torrent proxies	306	7	0
+2026-08-13	3 ephemeral: deploy tx	8	8	152688354474892685
+2026-08-13	4 ephemeral: via contract call	1192	1184	55760594596217598659
+2026-08-13	5 existing contract, other	6	6	161943984578749
+2026-08-14	1 builder payment	5654	5654	42153459426970393202
+2026-08-14	2 XEN Torrent proxies	17837	141	0
+2026-08-14	3 ephemeral: deploy tx	5	5	1008351669405000
+2026-08-14	4 ephemeral: via contract call	1023	980	18243919206356387724
+2026-08-14	5 existing contract, other	112	112	1475231687195834
+2026-08-15	1 builder payment	5871	5871	35682856783381684668
+2026-08-15	2 XEN Torrent proxies	56660	462	0
+2026-08-15	3 ephemeral: deploy tx	55	31	90351324593680356
+2026-08-15	4 ephemeral: via contract call	655	608	14438523796318290458
+2026-08-15	5 existing contract, other	29	29	1153084426785614
+2026-08-16	1 builder payment	5583	5583	39973964026625329870
+2026-08-16	2 XEN Torrent proxies	7975	70	0
+2026-08-16	3 ephemeral: deploy tx	9	9	44569846616812376
+2026-08-16	4 ephemeral: via contract call	722	704	29705552272040111298
+2026-08-16	5 existing contract, other	96	96	2661578728006105
+2026-08-17	1 builder payment	6635	6635	45875272768974544210
+2026-08-17	2 XEN Torrent proxies	2591	22	0
+2026-08-17	3 ephemeral: deploy tx	8	6	4887441990103413
+2026-08-17	4 ephemeral: via contract call	1407	1371	26846290976891918671
+2026-08-17	5 existing contract, other	166	166	3639974191546871
+2026-08-18	1 builder payment	6824	6824	44363149427249636174
+2026-08-18	2 XEN Torrent proxies	2426	21	0
+2026-08-18	3 ephemeral: deploy tx	15	15	43662644979884509
+2026-08-18	4 ephemeral: via contract call	1116	1105	33257428717601491830
+2026-08-18	5 existing contract, other	97	97	4957624152733125
+2026-08-19	1 builder payment	8062	8062	358310693780611673097
+2026-08-19	2 XEN Torrent proxies	978	13	0
+2026-08-19	3 ephemeral: deploy tx	11	11	297803409153084635
+2026-08-19	4 ephemeral: via contract call	1315	1243	35468187592975302596
+2026-08-19	5 existing contract, other	61	61	29219386597349422
+2026-08-20	1 builder payment	8665	8665	125515825647593179965
+2026-08-20	2 XEN Torrent proxies	46722	366	0
+2026-08-20	3 ephemeral: deploy tx	22	21	10641681506938312376
+2026-08-20	4 ephemeral: via contract call	1263	1228	52304516384892780044
+2026-08-20	5 existing contract, other	58	58	112798018136366315
+2026-08-21	1 builder payment	8991	8991	205415334853610649275
+2026-08-21	2 XEN Torrent proxies	29075	229	0
+2026-08-21	3 ephemeral: deploy tx	30	25	226224136413936143
+2026-08-21	4 ephemeral: via contract call	1298	1157	384388724881315475768
+2026-08-21	5 existing contract, other	50	50	127801762975865527
+2026-08-22	1 builder payment	8331	8331	173879584371888688168
+2026-08-22	2 XEN Torrent proxies	101755	815	0
+2026-08-22	3 ephemeral: deploy tx	18	17	168518992330268855
+2026-08-22	4 ephemeral: via contract call	843	708	9346552086004237133
+2026-08-22	5 existing contract, other	80	80	4706742135936330
+2026-08-23	1 builder payment	8259	8259	140109726049403630000
+2026-08-23	2 XEN Torrent proxies	17984	154	0
+2026-08-23	3 ephemeral: deploy tx	22	21	6403741947113351
+2026-08-23	4 ephemeral: via contract call	917	744	10782761368527519098
+2026-08-23	5 existing contract, other	80	80	3682858100022343
+2026-08-24	1 builder payment	7625	7625	137291749396043183096
+2026-08-24	2 XEN Torrent proxies	37627	297	0
+2026-08-24	3 ephemeral: deploy tx	19	18	172503408225162109
+2026-08-24	4 ephemeral: via contract call	1225	1200	23837872989059363544
+2026-08-24	5 existing contract, other	41	41	2738209187680946
+2026-08-25	1 builder payment	9626	9626	96462393724247822202
+2026-08-25	2 XEN Torrent proxies	30082	236	0
+2026-08-25	3 ephemeral: deploy tx	58	55	42769583797525280
+2026-08-25	4 ephemeral: via contract call	1719	1661	20004890277223038629
+2026-08-25	5 existing contract, other	70	70	4050392898560127
+2026-08-26	1 builder payment	10064	10064	106275273553576904725
+2026-08-26	2 XEN Torrent proxies	38427	302	0
+2026-08-26	3 ephemeral: deploy tx	24	19	27499013273203439
+2026-08-26	4 ephemeral: via contract call	1697	1291	84611669693502198688
+2026-08-26	5 existing contract, other	72	72	2144142091607543
+2026-08-27	1 builder payment	10561	10561	119637079048997093460
+2026-08-27	2 XEN Torrent proxies	670	7	0
+2026-08-27	3 ephemeral: deploy tx	9	9	76341717107770937
+2026-08-27	4 ephemeral: via contract call	1457	1368	19366303672334262984
+2026-08-27	5 existing contract, other	79	79	804084616137291
+2026-08-28	1 builder payment	11494	11494	129943246949941740366
+2026-08-28	2 XEN Torrent proxies	3156	28	0
+2026-08-28	3 ephemeral: deploy tx	71	44	77692893313111663
+2026-08-28	4 ephemeral: via contract call	1316	1238	25009073925739983267
+2026-08-28	5 existing contract, other	6	6	297897886186435
+2026-08-29	1 builder payment	11117	11117	53355208119331717777
+2026-08-29	2 XEN Torrent proxies	22155	187	0
+2026-08-29	3 ephemeral: deploy tx	116	113	230598906837902415
+2026-08-29	4 ephemeral: via contract call	1179	732	15938856840645222707
+2026-08-29	5 existing contract, other	16	16	105048036020033
+2026-08-30	1 builder payment	11302	11302	87406939263379678973
+2026-08-30	2 XEN Torrent proxies	1448	14	0
+2026-08-30	3 ephemeral: deploy tx	541	541	10616379224779039
+2026-08-30	4 ephemeral: via contract call	927	901	20107338600796921386
+2026-08-30	5 existing contract, other	69	67	233540225941262
+2026-08-31	1 builder payment	11047	11047	169645561952735991895
+2026-08-31	2 XEN Torrent proxies	1286	13	0
+2026-08-31	3 ephemeral: deploy tx	49	37	10949949065242912456
+2026-08-31	4 ephemeral: via contract call	1442	1397	37566674885624640235
+2026-08-31	5 existing contract, other	19	19	4782666426724129
+2026-09-01	1 builder payment	11219	11219	89550102113051593898
+2026-09-01	2 XEN Torrent proxies	2560	20	0
+2026-09-01	3 ephemeral: deploy tx	26	22	117974299466511287
+2026-09-01	4 ephemeral: via contract call	1965	1927	14616316480840854781
+2026-09-01	5 existing contract, other	221	221	15323286366421937
+2026-09-02	1 builder payment	11649	11649	86498603787742493273
+2026-09-02	2 XEN Torrent proxies	1149	11	0
+2026-09-02	3 ephemeral: deploy tx	16	14	54853283185627309
+2026-09-02	4 ephemeral: via contract call	1515	1451	22724748452197370462
+2026-09-02	5 existing contract, other	140	140	6452376481245868
+2026-09-03	1 builder payment	12606	12606	93913875051658941741
+2026-09-03	2 XEN Torrent proxies	527	5	0
+2026-09-03	3 ephemeral: deploy tx	33	26	1667542993083847958
+2026-09-03	4 ephemeral: via contract call	1596	1512	31402179117388306232
+2026-09-03	5 existing contract, other	99	99	6480731390545532
+2026-09-04	1 builder payment	12475	12475	122273786258637546638
+2026-09-04	2 XEN Torrent proxies	1385	13	0
+2026-09-04	3 ephemeral: deploy tx	12	12	2795158025260354
+2026-09-04	4 ephemeral: via contract call	1722	1689	34214975328543091714
+2026-09-04	5 existing contract, other	88	63	5296731343589991
+2026-09-05	1 builder payment	12254	12254	83071887784967907336
+2026-09-05	2 XEN Torrent proxies	9171	90	0
+2026-09-05	3 ephemeral: deploy tx	27	27	31907740559024358
+2026-09-05	4 ephemeral: via contract call	1089	858	9036411801086700472
+2026-09-05	5 existing contract, other	53	53	1345720730554086
+2026-09-06	1 builder payment	12432	12432	76375252620727150108
+2026-09-06	2 XEN Torrent proxies	6556	61	0
+2026-09-06	3 ephemeral: deploy tx	45	42	1661900148351191
+2026-09-06	4 ephemeral: via contract call	1442	920	31444050777285540969
+2026-09-06	5 existing contract, other	66	66	1265377435971987
+2026-09-07	1 builder payment	12748	12748	622765330366984359868
+2026-09-07	2 XEN Torrent proxies	532	5	0
+2026-09-07	3 ephemeral: deploy tx	13	12	552660184223919249
+2026-09-07	4 ephemeral: via contract call	1339	1334	26113394555120059430
+2026-09-07	5 existing contract, other	81	81	1127224044150224
+2026-09-08	1 builder payment	11839	11839	90004778541438414725
+2026-09-08	2 XEN Torrent proxies	1453	14	0
+2026-09-08	3 ephemeral: deploy tx	10	10	31627788617129215
+2026-09-08	4 ephemeral: via contract call	2061	1527	34391089998434918026
+2026-09-08	5 existing contract, other	119	118	10554392503293518
+2026-09-09	1 builder payment	11400	11400	132955889202768589067
+2026-09-09	3 ephemeral: deploy tx	14	13	3648745503656285497
+2026-09-09	4 ephemeral: via contract call	1891	1802	21586948099701699397
+2026-09-09	5 existing contract, other	136	136	4665640946403240
+2026-09-10	1 builder payment	10858	10858	83480742935032117914
+2026-09-10	3 ephemeral: deploy tx	13	13	18552525822193819
+2026-09-10	4 ephemeral: via contract call	1828	1783	28678152832285497111
+2026-09-10	5 existing contract, other	119	119	3021495125654582
+2026-09-11	1 builder payment	11443	11443	196692363402295266139
+2026-09-11	3 ephemeral: deploy tx	11	9	32291517054499712
+2026-09-11	4 ephemeral: via contract call	1484	1435	19632297156464602682
+2026-09-11	5 existing contract, other	152	152	9515773697886415
+2026-09-12	1 builder payment	10887	10887	111507239413437639555
+2026-09-12	2 XEN Torrent proxies	3383	41	0
+2026-09-12	3 ephemeral: deploy tx	11	11	28898125526782628
+2026-09-12	4 ephemeral: via contract call	689	616	18245192497661863970
+2026-09-12	5 existing contract, other	190	181	8157868338371103
+2026-09-13	1 builder payment	10081	10081	72887266684716395251
+2026-09-13	2 XEN Torrent proxies	11445	93	0
+2026-09-13	3 ephemeral: deploy tx	23	23	38582902713256819
+2026-09-13	4 ephemeral: via contract call	729	716	9464153370103921286
+2026-09-13	5 existing contract, other	8123	417	1661274001103430362
+2026-09-14	1 builder payment	10362	10362	95717482600144592809
+2026-09-14	2 XEN Torrent proxies	256	2	0
+2026-09-14	3 ephemeral: deploy tx	24	24	122291178832549509
+2026-09-14	4 ephemeral: via contract call	1623	1408	22234083791710490839
+2026-09-14	5 existing contract, other	141	141	6153187193633403
+2026-09-15	1 builder payment	11251	11251	166848327209787429698
+2026-09-15	2 XEN Torrent proxies	128	1	0
+2026-09-15	3 ephemeral: deploy tx	454	451	60782937760418153654
+2026-09-15	4 ephemeral: via contract call	1721	1377	22616998612608085013
+2026-09-15	5 existing contract, other	242	143	5166306952545900
+2026-09-16	1 builder payment	15227	15227	116251841800078481581
+2026-09-16	3 ephemeral: deploy tx	307	305	37739046119108345
+2026-09-16	4 ephemeral: via contract call	1663	1579	24163344855090242096
+2026-09-16	5 existing contract, other	150	150	10634021888597958
+2026-09-17	1 builder payment	16038	16038	122797953296293379476
+2026-09-17	2 XEN Torrent proxies	15	1	0
+2026-09-17	3 ephemeral: deploy tx	26	20	1249845391581749811
+2026-09-17	4 ephemeral: via contract call	1751	1594	56939458656552629914
+2026-09-17	5 existing contract, other	142	142	10720399828525135
+2026-09-18	1 builder payment	15872	15872	135740098441206652786
+2026-09-18	3 ephemeral: deploy tx	9	8	426921809525161787
+2026-09-18	4 ephemeral: via contract call	1489	1328	27927677496599742433
+2026-09-18	5 existing contract, other	285	284	44516955348257158
+2026-09-19	1 builder payment	18779	18779	116503783216088631532
+2026-09-19	2 XEN Torrent proxies	4551	49	0
+2026-09-19	3 ephemeral: deploy tx	21	15	262376218670671317
+2026-09-19	4 ephemeral: via contract call	714	704	24346563560320446187
+2026-09-19	5 existing contract, other	173	173	11330157126373260
+2026-09-20	1 builder payment	16293	16293	104020465315329304928
+2026-09-20	2 XEN Torrent proxies	1048	10	0
+2026-09-20	3 ephemeral: deploy tx	24	22	90028144376924438
+2026-09-20	4 ephemeral: via contract call	1070	864	16437653184608112477
+2026-09-20	5 existing contract, other	156	156	5663642276946468
+2026-09-21	1 builder payment	16308	16308	173889944395326939403
+2026-09-21	2 XEN Torrent proxies	60	1	0
+2026-09-21	3 ephemeral: deploy tx	69	24	1041618833916284836
+2026-09-21	4 ephemeral: via contract call	2674	1996	21441655087491459515
+2026-09-21	5 existing contract, other	160	160	20317971719928142
+2026-09-22	1 builder payment	16667	16667	113516316224542196085
+2026-09-22	2 XEN Torrent proxies	256	2	0
+2026-09-22	3 ephemeral: deploy tx	519	519	2296842402208180035
+2026-09-22	4 ephemeral: via contract call	1989	1546	25340796118154791599
+2026-09-22	5 existing contract, other	127	124	115867809123573121
+2026-09-23	1 builder payment	16191	16191	226983259320460382549
+2026-09-23	2 XEN Torrent proxies	138	2	0
+2026-09-23	3 ephemeral: deploy tx	153	151	4396794303491070145
+2026-09-23	4 ephemeral: via contract call	1588	1489	138738256468966381592
+2026-09-23	5 existing contract, other	104	104	10559285766592927
+2026-09-24	1 builder payment	13807	13807	205630805833337431120
+2026-09-24	2 XEN Torrent proxies	2	1	0
+2026-09-24	3 ephemeral: deploy tx	131	131	5444381336419592827
+2026-09-24	4 ephemeral: via contract call	1481	1428	13963306763614488148
+2026-09-24	5 existing contract, other	94	94	15860546015893226
+2026-09-25	1 builder payment	13828	13828	112750578207861519230
+2026-09-25	3 ephemeral: deploy tx	157	148	2940385213538065938
+2026-09-25	4 ephemeral: via contract call	1620	1330	27611825578531146870
+2026-09-25	5 existing contract, other	120	120	7426425802771683
+2026-09-26	1 builder payment	15327	15327	80092135449491569326
+2026-09-26	2 XEN Torrent proxies	7928	143	0
+2026-09-26	3 ephemeral: deploy tx	52	48	982738425529877213
+2026-09-26	4 ephemeral: via contract call	1168	861	9918206513632400558
+2026-09-26	5 existing contract, other	9224	373	6287903882546545240
+2026-09-27	1 builder payment	15550	15550	225498331522551925913
+2026-09-27	2 XEN Torrent proxies	4311	40	0
+2026-09-27	3 ephemeral: deploy tx	114	75	327383822317886466
+2026-09-27	4 ephemeral: via contract call	1282	881	11219644192886149606
+2026-09-27	5 existing contract, other	455	455	368565585300873329
+2026-09-28	1 builder payment	13646	13646	231563744188991530560
+2026-09-28	3 ephemeral: deploy tx	27	26	43061019495075454
+2026-09-28	4 ephemeral: via contract call	1744	1737	32270230524642928296
+2026-09-28	5 existing contract, other	467	467	174971343994258261
+2026-09-29	1 builder payment	14289	14289	217282371119032816746
+2026-09-29	2 XEN Torrent proxies	620	5	0
+2026-09-29	3 ephemeral: deploy tx	25	24	89299312692409161
+2026-09-29	4 ephemeral: via contract call	1449	1415	90985861652695318235
+2026-09-29	5 existing contract, other	578	578	179731305679988461
+2026-09-30	1 builder payment	16326	16326	111579817151224796376
+2026-09-30	2 XEN Torrent proxies	906	8	0
+2026-09-30	3 ephemeral: deploy tx	36	32	106033135466528755
+2026-09-30	4 ephemeral: via contract call	1819	1787	27096099328177877281
+2026-09-30	5 existing contract, other	189	189	40320421722207700
+2026-10-01	1 builder payment	15053	15053	110730318407618655951
+2026-10-01	2 XEN Torrent proxies	672	8	0
+2026-10-01	3 ephemeral: deploy tx	24	22	112946296997154135
+2026-10-01	4 ephemeral: via contract call	2140	2099	125801537969770201893
+2026-10-01	5 existing contract, other	2445	174	2551912802454664931
+2026-10-02	1 builder payment	16225	16225	99787802032773141376
+2026-10-02	2 XEN Torrent proxies	660	6	0
+2026-10-02	3 ephemeral: deploy tx	43	29	803546449813429280
+2026-10-02	4 ephemeral: via contract call	2101	2017	37174807309080055329
+2026-10-02	5 existing contract, other	325	325	78986662117060154
+2026-10-03	1 builder payment	20768	20768	62683048758107643050
+2026-10-03	2 XEN Torrent proxies	7099	70	0
+2026-10-03	3 ephemeral: deploy tx	100	86	315023160502808736
+2026-10-03	4 ephemeral: via contract call	903	891	18783498408615440493
+2026-10-03	5 existing contract, other	175	175	242156126991230073
+2026-10-04	1 builder payment	23948	23948	92303477085958376948
+2026-10-04	2 XEN Torrent proxies	10608	93	0
+2026-10-04	3 ephemeral: deploy tx	414	408	656652419259722545
+2026-10-04	4 ephemeral: via contract call	972	931	13654422900835954043
+2026-10-04	5 existing contract, other	141	141	20091131851738544
+2026-10-05	1 builder payment	19898	19898	149337145838393163490
+2026-10-05	2 XEN Torrent proxies	406	4	0
+2026-10-05	3 ephemeral: deploy tx	100	95	119025627496853848
+2026-10-05	4 ephemeral: via contract call	1555	1527	26625883067659055048
+2026-10-05	5 existing contract, other	159	159	47319384333707692
+2026-10-06	1 builder payment	21547	21547	162808790257364108383
+2026-10-06	2 XEN Torrent proxies	330	5	0
+2026-10-06	3 ephemeral: deploy tx	166	163	49752310439715566
+2026-10-06	4 ephemeral: via contract call	1508	1426	22707656960016139544
+2026-10-06	5 existing contract, other	198	198	63087281940785081
+2026-10-07	1 builder payment	20439	20439	146663402920643074800
+2026-10-07	2 XEN Torrent proxies	138	2	0
+2026-10-07	3 ephemeral: deploy tx	187	186	95487690875349520
+2026-10-07	4 ephemeral: via contract call	1534	1520	28698459423164735077
+2026-10-07	5 existing contract, other	141	141	8357657069899799882
+2026-10-08	1 builder payment	17051	17051	247598004982319461564
+2026-10-08	2 XEN Torrent proxies	1152	9	0
+2026-10-08	3 ephemeral: deploy tx	336	331	36659529198511837
+2026-10-08	4 ephemeral: via contract call	1633	1608	18518006023396806780
+2026-10-08	5 existing contract, other	139	139	57277025778150981
+2026-10-09	1 builder payment	13376	13376	89644247901905251117
+2026-10-09	2 XEN Torrent proxies	148	2	0
+2026-10-09	3 ephemeral: deploy tx	194	189	152005199651985314
+2026-10-09	4 ephemeral: via contract call	1219	1201	29623330521791820771
+2026-10-09	5 existing contract, other	58	58	7458543616685689
+2026-10-10	1 builder payment	12599	12599	80927328024731172434
+2026-10-10	2 XEN Torrent proxies	7901	89	0
+2026-10-10	3 ephemeral: deploy tx	176	172	57579832428607506
+2026-10-10	4 ephemeral: via contract call	831	815	14460280581015169239
+2026-10-10	5 existing contract, other	174	174	50167414441669411
+2026-10-11	1 builder payment	13616	13616	70251303849104404392
+2026-10-11	2 XEN Torrent proxies	24778	222	0
+2026-10-11	3 ephemeral: deploy tx	474	474	21234427824865402
+2026-10-11	4 ephemeral: via contract call	955	945	15553582942040217997
+2026-10-11	5 existing contract, other	193	193	94297876746736544
+2026-10-12	1 builder payment	13690	13690	102164946613610179937
+2026-10-12	2 XEN Torrent proxies	7410	61	0
+2026-10-12	3 ephemeral: deploy tx	551	549	7450343895806297
+2026-10-12	4 ephemeral: via contract call	1537	1494	22359561514525259795
+2026-10-12	5 existing contract, other	132	132	16458286787623149
+2026-10-13	1 builder payment	13504	13504	102255740012659653812
+2026-10-13	2 XEN Torrent proxies	784	7	0
+2026-10-13	3 ephemeral: deploy tx	429	424	91834181242593212
+2026-10-13	4 ephemeral: via contract call	1468	1458	24611151003867653425
+2026-10-13	5 existing contract, other	292	250	137425800162642599
+2026-10-14	1 builder payment	12846	12846	119587567223502298724
+2026-10-14	2 XEN Torrent proxies	10	1	0
+2026-10-14	3 ephemeral: deploy tx	266	265	29061520828481503
+2026-10-14	4 ephemeral: via contract call	1831	1701	25940650794003976720
+2026-10-14	5 existing contract, other	215	215	35543222931372106
+2026-10-15	1 builder payment	13998	13998	167830188809582082366
+2026-10-15	2 XEN Torrent proxies	384	3	0
+2026-10-15	3 ephemeral: deploy tx	296	295	2010222259967672
+2026-10-15	4 ephemeral: via contract call	1867	1681	37887845926968109627
+2026-10-15	5 existing contract, other	323	323	134214710774370725
+2026-10-16	1 builder payment	12697	12697	77469452927395502733
+2026-10-16	2 XEN Torrent proxies	20	1	0
+2026-10-16	3 ephemeral: deploy tx	221	219	9184559743434733
+2026-10-16	4 ephemeral: via contract call	1446	1437	23893231979507693899
+2026-10-16	5 existing contract, other	143	136	21020906671461995
+2026-10-17	1 builder payment	12147	12147	52068096126791080391
+2026-10-17	2 XEN Torrent proxies	21878	283	0
+2026-10-17	3 ephemeral: deploy tx	290	284	702919202217708268
+2026-10-17	4 ephemeral: via contract call	1057	891	54298341474999149447
+2026-10-17	5 existing contract, other	300	300	15270035615887862
+2026-10-18	1 builder payment	12407	12407	52338349341031455532
+2026-10-18	2 XEN Torrent proxies	13167	158	0
+2026-10-18	3 ephemeral: deploy tx	277	268	436727928733735420
+2026-10-18	4 ephemeral: via contract call	2386	994	22969148607130701341
+2026-10-18	5 existing contract, other	111	111	20410260943319761
+2026-10-19	1 builder payment	12577	12577	77417856401491518146
+2026-10-19	2 XEN Torrent proxies	3285	29	0
+2026-10-19	3 ephemeral: deploy tx	319	298	13282556772592086
+2026-10-19	4 ephemeral: via contract call	1646	1530	53503005065237212829
+2026-10-19	5 existing contract, other	110	110	387503516721660548
+2026-10-20	1 builder payment	11903	11903	118728619227898417422
+2026-10-20	3 ephemeral: deploy tx	310	290	139346741443242917
+2026-10-20	4 ephemeral: via contract call	1824	1617	39224987384587913520
+2026-10-20	5 existing contract, other	141	140	157347790778770292
+2026-10-21	1 builder payment	12073	12073	88460360069201033620
+2026-10-21	2 XEN Torrent proxies	424	7	0
+2026-10-21	3 ephemeral: deploy tx	534	527	109338423938900164
+2026-10-21	4 ephemeral: via contract call	1620	1500	28014512185875501023
+2026-10-21	5 existing contract, other	120	120	20201505320577415
+2026-10-22	1 builder payment	12053	12053	80625946384396544354
+2026-10-22	2 XEN Torrent proxies	40	2	0
+2026-10-22	3 ephemeral: deploy tx	314	309	213571287058840124
+2026-10-22	4 ephemeral: via contract call	1763	1745	43718069578012136197
+2026-10-22	5 existing contract, other	75	75	35153605122050244
+2026-10-23	1 builder payment	12156	12156	71399557763997957310
+2026-10-23	2 XEN Torrent proxies	173	4	0
+2026-10-23	3 ephemeral: deploy tx	816	813	10214434715883443289
+2026-10-23	4 ephemeral: via contract call	1624	1536	64171913675763291195
+2026-10-23	5 existing contract, other	455	455	85828154995632769
+2026-10-24	1 builder payment	12636	12636	72741620773220554012
+2026-10-24	2 XEN Torrent proxies	22571	197	0
+2026-10-24	3 ephemeral: deploy tx	1027	643	177953944480506528
+2026-10-24	4 ephemeral: via contract call	4356	945	26171475262007350796
+2026-10-24	5 existing contract, other	114	114	5089039061304999
+2026-10-25	1 builder payment	12066	12066	45534782218840317553
+2026-10-25	2 XEN Torrent proxies	7372	59	0
+2026-10-25	3 ephemeral: deploy tx	350	349	23503966829786767
+2026-10-25	4 ephemeral: via contract call	1326	1007	39866414980525158043
+2026-10-25	5 existing contract, other	110	110	114255163239068118
+2026-10-26	1 builder payment	12658	12658	69953454684700113616
+2026-10-26	3 ephemeral: deploy tx	420	419	29311573476688301
+2026-10-26	4 ephemeral: via contract call	1662	1522	30453008792899713308
+2026-10-26	5 existing contract, other	150	150	1965296561419811
+2026-10-27	1 builder payment	12255	12255	71516695435570265827
+2026-10-27	2 XEN Torrent proxies	188	2	0
+2026-10-27	3 ephemeral: deploy tx	594	594	36232233644455333
+2026-10-27	4 ephemeral: via contract call	2013	1784	77989387776308780470
+2026-10-27	5 existing contract, other	86	86	499573798810864117
+2026-10-28	1 builder payment	12415	12415	67989913071253047709
+2026-10-28	2 XEN Torrent proxies	208	3	0
+2026-10-28	3 ephemeral: deploy tx	541	540	27001506903815796
+2026-10-28	4 ephemeral: via contract call	1840	1748	39684700892475845079
+2026-10-28	5 existing contract, other	515	515	24188639037358782
+2026-10-29	1 builder payment	13359	13359	5526736553148139029559
+2026-10-29	2 XEN Torrent proxies	2344	19	0
+2026-10-29	3 ephemeral: deploy tx	393	392	145047495032438983
+2026-10-29	4 ephemeral: via contract call	1559	1547	34663466384347041251
+2026-10-29	5 existing contract, other	144	144	70090043237405576465
+2026-10-30	1 builder payment	15101	15101	5810557029908439021434
+2026-10-30	2 XEN Torrent proxies	800	7	0
+2026-10-30	3 ephemeral: deploy tx	120	120	30485981916026292
+2026-10-30	4 ephemeral: via contract call	2289	2253	36892226400675437801
+2026-10-30	5 existing contract, other	330	330	5242925160472513929
+2026-10-31	1 builder payment	14036	14036	1191522604510181084474
+2026-10-31	2 XEN Torrent proxies	2008	28	0
+2026-10-31	3 ephemeral: deploy tx	278	277	228309073347055403
+2026-10-31	4 ephemeral: via contract call	1218	1085	13270089491125418137
+2026-10-31	5 existing contract, other	143	143	15991141766308459631
+2026-11-01	1 builder payment	12154	12154	52493316934359719977
+2026-11-01	2 XEN Torrent proxies	1475	14	0
+2026-11-01	3 ephemeral: deploy tx	407	400	330096894708412571
+2026-11-01	4 ephemeral: via contract call	1818	1485	137727174494967141857
+2026-11-01	5 existing contract, other	47	47	2443995744603425
+2026-11-02	1 builder payment	12373	12373	82977819475547171960
+2026-11-02	2 XEN Torrent proxies	517	5	0
+2026-11-02	3 ephemeral: deploy tx	479	476	279673804071498275
+2026-11-02	4 ephemeral: via contract call	2787	2512	143056042715680202420
+2026-11-02	5 existing contract, other	180	180	5029217125877780
+2026-11-03	1 builder payment	13149	13080	110672725282575325844
+2026-11-03	3 ephemeral: deploy tx	406	405	25495286554927850
+2026-11-03	4 ephemeral: via contract call	1839	1786	28706835051581136054
+2026-11-03	5 existing contract, other	69	69	7475427196704626
+2026-11-04	1 builder payment	14210	13981	341515200413902696389
+2026-11-04	2 XEN Torrent proxies	128	1	0
+2026-11-04	3 ephemeral: deploy tx	373	373	317318309000245474
+2026-11-04	4 ephemeral: via contract call	1943	1876	42727544123002633365
+2026-11-04	5 existing contract, other	69	69	8925239653225062
+2026-11-05	1 builder payment	12884	12778	367743629078465889756
+2026-11-05	3 ephemeral: deploy tx	252	252	8147380235395859
+2026-11-05	4 ephemeral: via contract call	2046	1899	41467776879514471596
+2026-11-05	5 existing contract, other	33	33	7189959362566143
+2026-11-06	1 builder payment	12750	12395	81790294980410739934
+2026-11-06	3 ephemeral: deploy tx	248	248	1901488252834414
+2026-11-06	4 ephemeral: via contract call	1848	1706	52689518006989363753
+2026-11-06	5 existing contract, other	22	22	2725075622817211
+2026-11-07	1 builder payment	12176	11910	59341314653546622058
+2026-11-07	2 XEN Torrent proxies	4292	46	0
+2026-11-07	3 ephemeral: deploy tx	340	340	42482305127747319
+2026-11-07	4 ephemeral: via contract call	979	947	30500921252991759411
+2026-11-07	5 existing contract, other	2311	153	2349150775258858977
+2026-11-08	1 builder payment	12092	11688	354662427139045914486
+2026-11-08	2 XEN Torrent proxies	5973	49	0
+2026-11-08	3 ephemeral: deploy tx	507	459	19956877926355227
+2026-11-08	4 ephemeral: via contract call	1358	1158	45966729883433249511
+2026-11-08	5 existing contract, other	42	42	247084251991588751
+2026-11-09	1 builder payment	12682	12059	99529586343793337878
+2026-11-09	2 XEN Torrent proxies	160	2	0
+2026-11-09	3 ephemeral: deploy tx	264	264	10872233026726771
+2026-11-09	4 ephemeral: via contract call	1845	1813	171054731855991073581
+2026-11-09	5 existing contract, other	57	57	3069571491715067
+2026-11-10	1 builder payment	11225	10683	184318257238929908216
+2026-11-10	2 XEN Torrent proxies	50	1	0
+2026-11-10	3 ephemeral: deploy tx	492	492	123816387646751168
+2026-11-10	4 ephemeral: via contract call	2076	1817	40086790579274343534
+2026-11-10	5 existing contract, other	67	66	100680852802477200
+2026-11-11	1 builder payment	10509	9940	108711835781931356401
+2026-11-11	3 ephemeral: deploy tx	703	703	33939390624223134
+2026-11-11	4 ephemeral: via contract call	1770	1672	31843250889610198112
+2026-11-11	5 existing contract, other	159	158	132378869151058845
+2026-11-12	1 builder payment	11172	10588	178578401718950209415
+2026-11-12	2 XEN Torrent proxies	148	2	0
+2026-11-12	3 ephemeral: deploy tx	587	587	63072624999936169
+2026-11-12	4 ephemeral: via contract call	1903	1707	162943744789139854301
+2026-11-12	5 existing contract, other	3387	681	4008960062958277861
+2026-11-13	1 builder payment	11606	10619	739643222734748784997
+2026-11-13	2 XEN Torrent proxies	940	12	0
+2026-11-13	3 ephemeral: deploy tx	763	763	88733793034401999
+2026-11-13	4 ephemeral: via contract call	1763	1664	49596592115689499617
+2026-11-13	5 existing contract, other	196	191	171687015114889213
+2026-11-14	1 builder payment	11980	11019	617075850924893149567
+2026-11-14	2 XEN Torrent proxies	8671	68	0
+2026-11-14	3 ephemeral: deploy tx	551	551	47881087273366400
+2026-11-14	4 ephemeral: via contract call	1341	1307	67212996419596835285
+2026-11-14	5 existing contract, other	2851	98	2830207538386972978
+2026-11-15	1 builder payment	10801	10104	230464382618668410163
+2026-11-15	2 XEN Torrent proxies	14479	183	0
+2026-11-15	3 ephemeral: deploy tx	585	584	115988898843350477
+2026-11-15	4 ephemeral: via contract call	1241	1227	35275303899310596868
+2026-11-15	5 existing contract, other	143	138	112562822499118767
+2026-11-16	1 builder payment	11425	10750	107321566042980262891
+2026-11-16	2 XEN Torrent proxies	8828	119	0
+2026-11-16	3 ephemeral: deploy tx	725	714	8218587663982631862
+2026-11-16	4 ephemeral: via contract call	1998	1919	40233991082377851444
+2026-11-16	5 existing contract, other	100	92	609249697415688802
+2026-11-17	1 builder payment	12087	10139	110740060615096262565
+2026-11-17	2 XEN Torrent proxies	19900	158	0
+2026-11-17	3 ephemeral: deploy tx	962	813	121063570286738459
+2026-11-17	4 ephemeral: via contract call	1983	1914	44127224309805723623
+2026-11-17	5 existing contract, other	129	126	17275450318924628
+2026-11-18	1 builder payment	11733	10387	1071262871115710328647
+2026-11-18	2 XEN Torrent proxies	6784	53	0
+2026-11-18	3 ephemeral: deploy tx	670	670	68369564771506927
+2026-11-18	4 ephemeral: via contract call	2195	2079	91733979610189822232
+2026-11-18	5 existing contract, other	49	45	16990589031733173
+2026-11-19	1 builder payment	12983	10724	125950265408569128568
+2026-11-19	3 ephemeral: deploy tx	590	590	56638054184804960
+2026-11-19	4 ephemeral: via contract call	1968	1915	249932612140935092328
+2026-11-19	5 existing contract, other	3068	94	5633557316450570122
+2026-11-20	1 builder payment	13759	11467	698925073892279265114
+2026-11-20	2 XEN Torrent proxies	161	2	0
+2026-11-20	3 ephemeral: deploy tx	415	415	239836161909736841
+2026-11-20	4 ephemeral: via contract call	2025	1971	225119529645505069288
+2026-11-20	5 existing contract, other	96	96	119571798042095844
+2026-11-21	1 builder payment	16602	12353	813828415298480072071
+2026-11-21	2 XEN Torrent proxies	3636	47	0
+2026-11-21	3 ephemeral: deploy tx	919	918	3492211480057350129
+2026-11-21	4 ephemeral: via contract call	1327	1288	48469744048398367491
+2026-11-21	5 existing contract, other	125	118	311057849962381956
+2026-11-22	1 builder payment	13457	11477	125251532674203514483
+2026-11-22	2 XEN Torrent proxies	8117	68	0
+2026-11-22	3 ephemeral: deploy tx	1248	1248	19430815257484328
+2026-11-22	4 ephemeral: via contract call	1177	1114	42527863982647755845
+2026-11-22	5 existing contract, other	176	169	2442832230835104761
+2026-11-23	1 builder payment	13764	11278	242410949670374901074
+2026-11-23	2 XEN Torrent proxies	5929	54	0
+2026-11-23	3 ephemeral: deploy tx	863	863	110031429539015575
+2026-11-23	4 ephemeral: via contract call	2368	2318	110251157428137208169
+2026-11-23	5 existing contract, other	109	101	1453883483560792154
+2026-11-24	1 builder payment	12364	11346	123641179383345043764
+2026-11-24	2 XEN Torrent proxies	4392	36	0
+2026-11-24	3 ephemeral: deploy tx	612	612	158137803297403649
+2026-11-24	4 ephemeral: via contract call	1934	1880	65074640884605074800
+2026-11-24	5 existing contract, other	88	85	135174815975661854
+2026-11-25	1 builder payment	12502	10916	187458882597440288936
+2026-11-25	2 XEN Torrent proxies	1288	12	0
+2026-11-25	3 ephemeral: deploy tx	525	525	8505100269977655
+2026-11-25	4 ephemeral: via contract call	2275	2242	75564319237112106529
+2026-11-25	5 existing contract, other	241	241	211162742010281598
+2026-11-26	1 builder payment	11665	10549	75530731689597962170
+2026-11-26	2 XEN Torrent proxies	1734	15	0
+2026-11-26	3 ephemeral: deploy tx	727	725	267763233839037414
+2026-11-26	4 ephemeral: via contract call	1818	1741	88756073682297244011
+2026-11-26	5 existing contract, other	128	108	218222709663952538
+2026-11-27	1 builder payment	13161	10943	178221374880944662590
+2026-11-27	2 XEN Torrent proxies	2872	63	0
+2026-11-27	3 ephemeral: deploy tx	359	358	371288980000000
+2026-11-27	4 ephemeral: via contract call	2886	1827	80192966964943122018
+2026-11-27	5 existing contract, other	38	35	276827913279765234
+2026-11-28	1 builder payment	13094	10421	89513460143762688278
+2026-11-28	2 XEN Torrent proxies	14681	176	0
+2026-11-28	3 ephemeral: deploy tx	412	412	769460546235156689
+2026-11-28	4 ephemeral: via contract call	997	954	41302344815635716449
+2026-11-28	5 existing contract, other	92	92	127666992698734538
+2026-11-29	1 builder payment	14407	10431	130420483291413953385
+2026-11-29	2 XEN Torrent proxies	8746	70	0
+2026-11-29	3 ephemeral: deploy tx	368	368	25483952422055997
+2026-11-29	4 ephemeral: via contract call	1335	1305	64547062911007162089
+2026-11-29	5 existing contract, other	161	160	13219967386656894
+2026-11-30	1 builder payment	14779	10446	108998496907213676288
+2026-11-30	2 XEN Torrent proxies	2008	16	0
+2026-11-30	3 ephemeral: deploy tx	255	255	4510893667665663
+2026-11-30	4 ephemeral: via contract call	2189	1987	65401654276552497487
+2026-11-30	5 existing contract, other	37	34	82543519566384902
+2026-12-01	1 builder payment	13504	10725	89239034671002753027
+2026-12-01	2 XEN Torrent proxies	1591	14	0
+2026-12-01	3 ephemeral: deploy tx	449	449	15679777283024445
+2026-12-01	4 ephemeral: via contract call	2378	2294	45982052523581071515
+2026-12-01	5 existing contract, other	13	11	195744447414754125
+2026-12-02	1 builder payment	13102	10765	212908746897734033377
+2026-12-02	3 ephemeral: deploy tx	467	467	244689530773000
+2026-12-02	4 ephemeral: via contract call	2165	2120	50071679128042337354
+2026-12-02	5 existing contract, other	55	53	540969092748753767
+2026-12-03	1 builder payment	13446	11241	2538177021344960524411
+2026-12-03	3 ephemeral: deploy tx	95	95	14963099888915840
+2026-12-03	4 ephemeral: via contract call	2345	2315	59982102937266869214
+2026-12-03	5 existing contract, other	17	14	498909226797162829
+2026-12-04	1 builder payment	15150	12054	5395551418979672721652
+2026-12-04	2 XEN Torrent proxies	128	1	0
+2026-12-04	3 ephemeral: deploy tx	156	154	10462084388283024
+2026-12-04	4 ephemeral: via contract call	2785	2548	57145945141054338396
+2026-12-04	5 existing contract, other	88	86	1536317577460298283
+2026-12-05	1 builder payment	15495	13228	5208349169103319282024
+2026-12-05	2 XEN Torrent proxies	1246	16	0
+2026-12-05	3 ephemeral: deploy tx	27	27	5044920461190662187
+2026-12-05	4 ephemeral: via contract call	2383	2220	57429911982065869038
+2026-12-05	5 existing contract, other	33	29	851623272851742767
+2026-12-06	1 builder payment	14253	12128	270487641518771164195
+2026-12-06	2 XEN Torrent proxies	30280	336	0
+2026-12-06	3 ephemeral: deploy tx	181	181	64662240410876538
+2026-12-06	4 ephemeral: via contract call	2063	1950	75974315769263416800
+2026-12-06	5 existing contract, other	77	77	567668018828993302
+2026-12-07	1 builder payment	14457	11938	311278952739242857146
+2026-12-07	2 XEN Torrent proxies	5956	54	0
+2026-12-07	3 ephemeral: deploy tx	358	358	38268256344116828
+2026-12-07	4 ephemeral: via contract call	2477	2364	89829370758685279093
+2026-12-07	5 existing contract, other	54	50	1214174315284320785
+2026-12-08	1 builder payment	14205	11148	675638967298614124100
+2026-12-08	2 XEN Torrent proxies	10444	83	0
+2026-12-08	3 ephemeral: deploy tx	377	371	83669177161764170
+2026-12-08	4 ephemeral: via contract call	2009	1951	44445336112087434837
+2026-12-08	5 existing contract, other	31	29	1102003175887416105
+2026-12-09	1 builder payment	17072	11449	206470200930605403521
+2026-12-09	2 XEN Torrent proxies	9780	78	0
+2026-12-09	3 ephemeral: deploy tx	302	302	171272240000000
+2026-12-09	4 ephemeral: via contract call	2477	2362	46369321706775142102
+2026-12-09	5 existing contract, other	49	46	633472204093766601
+2026-12-10	1 builder payment	17413	11686	141276000421672115316
+2026-12-10	2 XEN Torrent proxies	1674	14	0
+2026-12-10	3 ephemeral: deploy tx	333	333	3646478909603818
+2026-12-10	4 ephemeral: via contract call	2602	2549	70897783743541386128
+2026-12-10	5 existing contract, other	177	174	1252096357458902713
+2026-12-11	1 builder payment	17553	11350	120105165420727311847
+2026-12-11	2 XEN Torrent proxies	854	8	0
+2026-12-11	3 ephemeral: deploy tx	610	610	5374539043430617
+2026-12-11	4 ephemeral: via contract call	2262	2187	83177835506260547608
+2026-12-11	5 existing contract, other	186	181	563402160796159905
+2026-12-12	1 builder payment	14665	10566	53911799261755026315
+2026-12-12	2 XEN Torrent proxies	9131	86	0
+2026-12-12	3 ephemeral: deploy tx	558	558	6381003864436751
+2026-12-12	4 ephemeral: via contract call	1448	1396	37960307988672981596
+2026-12-12	5 existing contract, other	180	177	594326890617808217
+2026-12-13	1 builder payment	13896	10168	69654777577977602722
+2026-12-13	2 XEN Torrent proxies	8314	76	0
+2026-12-13	3 ephemeral: deploy tx	309	309	6531024340000000
+2026-12-13	4 ephemeral: via contract call	1405	1317	31270488306539484204
+2026-12-13	5 existing contract, other	163	160	264014525471656465
+2026-12-14	1 builder payment	18577	11225	263967932853432137548
+2026-12-14	2 XEN Torrent proxies	1682	16	0
+2026-12-14	3 ephemeral: deploy tx	343	343	23039978552638918
+2026-12-14	4 ephemeral: via contract call	2363	2232	69665759276208616700
+2026-12-14	5 existing contract, other	142	139	363308126328681857
+2026-12-15	1 builder payment	18316	11651	806740201664658406251
+2026-12-15	2 XEN Torrent proxies	1044	9	0
+2026-12-15	3 ephemeral: deploy tx	344	344	23504732133256004
+2026-12-15	4 ephemeral: via contract call	2791	2628	88790366925657002539
+2026-12-15	5 existing contract, other	214	210	962453875636048743
+2026-12-16	1 builder payment	16025	11506	846582547004527410054
+2026-12-16	2 XEN Torrent proxies	896	7	0
+2026-12-16	3 ephemeral: deploy tx	259	259	504881483505366567
+2026-12-16	4 ephemeral: via contract call	2373	2271	100197295289979473362
+2026-12-16	5 existing contract, other	457	314	21081712265501178162
+2026-12-17	1 builder payment	6614	5010	46742887631095767553
+2026-12-17	2 XEN Torrent proxies	762	8	0
+2026-12-17	3 ephemeral: deploy tx	102	102	30511951063099425
+2026-12-17	4 ephemeral: via contract call	800	791	31024339512224364488
+2026-12-17	5 existing contract, other	145	142	651099166796751568

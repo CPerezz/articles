@@ -22,6 +22,18 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 # --------------------------------------------------------------------------- #
 ARTICLES = [
     {
+        "folder": "selfdestruct-in-frames",
+        "source": "selfdestruct-in-frames.md",
+        "eyebrow": "EIPS · FRAME TRANSACTIONS",
+        "card_title": "Who still needs SELFDESTRUCT? A year of mainnet, and what frame transactions should do with it",
+        "date": "2026",
+        "tags": "Ethereum · EIP-8141 · EIP-6780 · EIP-4758 · SELFDESTRUCT",
+        "blurb": "EIP-8141 now makes SELFDESTRUCT revert in frame transactions, pending an analysis of what it "
+                 "breaks. Every SELFDESTRUCT of the last year, what each use is for, the replay bug verified in "
+                 "EELS, 690 real transactions replayed under each rule, and why I'd make it a SENDALL instead.",
+        "repo": "selfdestruct-in-frames/",
+    },
+    {
         "folder": "faster-path-pq-key-rotation",
         "source": "faster-path-pq-key-rotation.md",
         "eyebrow": "EIPS · POST-QUANTUM",

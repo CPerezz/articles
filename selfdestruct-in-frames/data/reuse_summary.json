@@ -1,0 +1,39 @@
+{
+ "deletions": 557787,
+ "addresses": 465642,
+ "recreations": 98885,
+ "recreated_addresses": 34379,
+ "factories": 130,
+ "eth_out_by_recreations": 3137.569347690845,
+ "median_blocks_since_previous_sweep": 5956.0,
+ "p90_blocks_since_previous_sweep": 245818.80000000005,
+ "residue_accounts": 803229,
+ "residue_accounts_without_code": 795667,
+ "residue_slot_writes": 0,
+ "second_creation_operators": 56,
+ "second_creation_reverts": 52,
+ "third_party_operators": 56,
+ "third_party_anyone_can_trigger": 15,
+ "rule_ce": [
+  {
+   "metric": "total",
+   "pairs": "966351",
+   "transactions": ""
+  },
+  {
+   "metric": "create_below_top",
+   "pairs": "863427",
+   "transactions": "607089"
+  },
+  {
+   "metric": "rule_c_straddle",
+   "pairs": "7528",
+   "transactions": "4933"
+  },
+  {
+   "metric": "rule_e_self_sender",
+   "pairs": "0",
+   "transactions": ""
+  }
+ ]
+}

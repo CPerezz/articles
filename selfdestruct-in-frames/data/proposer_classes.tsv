@@ -1,0 +1,5 @@
+class	fee_recipients
+no code	30205
+accepts 2,300 gas	5678
+needs more than 2,300 gas	2845
+rejects a CALL	7

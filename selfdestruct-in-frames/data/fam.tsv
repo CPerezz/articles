@@ -1,0 +1,6 @@
+fam	n_sd	n_tx	n_senders	n_entry	n_contracts	n_benef	eth	n_sd_failed_tx
+1 builder payment	1660845	1554393	22	7	239	35016	47201.1	0
+2 XEN Torrent proxies	3189403	27784	826	1	3189358	1	0	45
+3 ephemeral: deploy tx	107476	92405	5520	1	107456	7234	12223.9	8
+4 ephemeral: via contract call	450080	359749	1217	366	357960	10379	89813.5	2532
+5 existing contract, other	63871	23615	773	949	32064	1506	397	0
