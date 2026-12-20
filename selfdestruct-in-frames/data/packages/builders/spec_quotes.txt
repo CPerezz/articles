@@ -1,0 +1,102 @@
+ePBS (Gloas / EIP-7732) payment path, quoted verbatim.
+
+Pin: consensus-specs commit ce7e716e50f4337cd40038257d9517ed2bd9b950 (master, fetched 2026-12-17T22:39:39Z),
+files specs/gloas/beacon-chain.md, specs/gloas/builder.md, specs/gloas/p2p-interface.md (fetched to
+gloas-beacon-chain.md, gloas-p2p-interface.md beside this file). Also projects/selfdestruct-frame-tx/pinned/
+eip-7732-master-c97a3d15.md (lines 184-185 BuilderPendingWithdrawal, 426-427 process_execution_payload_bid /
+settle the parent's builder payment, 468 "must not carry an execution_payment").
+
+=== 1. The CL balance path (how a bid pays the proposer) ===
+
+Types (gloas-beacon-chain.md):
+
+    class BuilderPendingWithdrawal(Container):
+        fee_recipient: ExecutionAddress
+        amount: Gwei
+        builder_index: BuilderIndex
+
+    class BuilderPendingPayment(Container):
+        weight: Gwei
+        withdrawal: BuilderPendingWithdrawal
+        proposer_index: ValidatorIndex
+
+process_execution_payload_bid (gloas-beacon-chain.md) records the payment when the block is processed:
+
+    if amount > 0:
+        pending_payment = BuilderPendingPayment(
+            weight=Gwei(0),
+            withdrawal=BuilderPendingWithdrawal(
+                fee_recipient=bid.fee_recipient,
+                amount=amount,
+                builder_index=builder_index,
+            ),
+            proposer_index=get_beacon_proposer_index(state),
+        )
+        state.builder_pending_payments[SLOTS_PER_EPOCH + bid.slot % SLOTS_PER_EPOCH] = pending_payment
+
+settle_builder_payment (called from apply_parent_execution_payload, processing the parent block's payment
+when its child is imported) turns the pending payment into a withdrawal:
+
+    def settle_builder_payment(state: BeaconState, payment_index: Uint64) -> None:
+        payment = state.builder_pending_payments[payment_index]
+        if payment.withdrawal.amount > 0:
+            state.builder_pending_withdrawals.append(payment.withdrawal)
+        state.builder_pending_payments[payment_index] = BuilderPendingPayment.empty()
+
+process_withdrawals (EIP-7732's modification, described in the pinned EIP-7732 text, confirmed by the
+beacon-chain.md prose): "Builder withdrawals are processed first, from the builder_pending_withdrawals queue,
+followed by pending partial withdrawals, a sweep of exited builders, and finally the usual validator sweep."
+
+So the proposer's payment is an ordinary EL withdrawal (the same mechanism as a validator's withdrawal: a
+consensus-layer balance credit applied at the end of the slot, which runs no EVM code and needs no execution
+transaction) addressed to bid.fee_recipient, funded from the builder's own staked balance, queued at bid
+inclusion and paid out when the next block settles it. No SELFDESTRUCT, no CALL, no transaction of any kind
+moves this ETH on the execution side.
+
+=== 2. execution_payment: declared, forced to zero, unused in state transition ===
+
+Field (gloas-beacon-chain.md, ExecutionPayloadBid):
+
+    class ExecutionPayloadBid(ProgressiveContainer):
+        ...
+        value: Gwei
+        execution_payment: Gwei
+        ...
+
+builder.md (the honest-builder guide), on how to set it:
+
+    "Set bid.execution_payment to zero. A non-zero value indicates a trusted execution-layer payment. Bids
+    with non-zero execution_payment MUST NOT be broadcast to the execution_payload_bid gossip topic."
+
+p2p-interface.md, gossip validation for execution_payload_bid (gloas-p2p-interface.md:1079-1081):
+
+    # [REJECT] The bid's execution payment is zero
+    if bid.execution_payment != 0:
+        raise GossipReject("bid's execution payment must be zero")
+
+Pinned EIP-7732 text (eip-7732-master-c97a3d15.md:468), the P2P section: "bids must match the proposer's
+preferences and must not carry an execution_payment."
+
+grep of gloas-beacon-chain.md for "execution_payment" finds exactly one hit: the field's declaration quoted
+above. process_execution_payload_bid (the only place a bid is validated and acted on at the consensus layer)
+never reads bid.execution_payment. So at this pinned commit the field is declared in the wire type and forced
+to zero by the one gossip rule that mentions it, but it has no effect on any state transition: there is no
+wired-up execution-layer payment path in Gloas consensus. The field reads as a reserved slot for a future
+"trusted" (non-gossiped, presumably builder-relay-private) execution-layer payment, not a live mechanism.
+
+=== 3. MEV-Boost / relay plans after Glamsterdam ===
+
+Glamsterdam/ePBS mainnet activation is dated 2027-01-26 per the brief; EIP-7732 reached Last Call with a
+2026-11-01 deadline (blog.stake.fish, "MEV-Boost relays in 2026: market share, filtering and ePBS").
+- No forced migration: "The existing MEV-boost and relay setup continues to function exactly as it does
+  today ... there is no forced migration. The new ePBS builder market is strictly opt-in."
+  (figment.io, "Glamsterdam: What Ethereum's Next Upgrade Means for Institutional Stakers")
+- Relays become optional, not load-bearing, once the CL enforces payment itself: "Because the builder's
+  payment is enforced by the protocol, validators receive their promised MEV revenue without trusting a
+  relay." (chainlabo.com, "Ethereum Glamsterdam Upgrade 2026")
+- MEV-Boost's own stewardship moved to a new non-profit on 2026-12-07: "On 7 December 2026, the repository
+  was migrated from flashbots/mev-boost to the PBS Foundation, which maintains it from now on."
+  (github.com/PBS-Foundation/mev-boost; collective.flashbots.net, "MEV-Boost is moving to the PBS Foundation")
+[INFERENCE: the three summarized bullets above come from secondary/blog sources surfaced by a hosted search,
+not read first-hand in full; the MEV-Boost repository migration and the EIP-7732/consensus-specs quotes above
+it are primary-source and were read directly.]

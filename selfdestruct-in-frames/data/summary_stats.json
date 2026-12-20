@@ -1,0 +1,227 @@
+{
+ "columns": [
+  "block_number",
+  "tx_hash",
+  "internal_index",
+  "family",
+  "contract",
+  "beneficiary",
+  "wei",
+  "created_same_tx",
+  "is_init_code",
+  "depth",
+  "in_reverted_subcall",
+  "beneficiary_kind",
+  "contract_is_sender",
+  "straddle_subcalls",
+  "created_before_in_window",
+  "recreated_later_in_window",
+  "tx_type",
+  "sender",
+  "entry",
+  "factory",
+  "path_signature",
+  "code_id",
+  "month"
+ ],
+ "totals": {
+  "executions": 5471675,
+  "transactions": 2057941,
+  "eth": 149635.5986167602
+ },
+ "by_family": [
+  {
+   "family": "1",
+   "executions": 1660845,
+   "transactions": 1554393,
+   "eth": 47201.11017567595,
+   "deletes": 231,
+   "in_reverted": 0
+  },
+  {
+   "family": "2",
+   "executions": 3189403,
+   "transactions": 27784,
+   "eth": 0.0,
+   "deletes": 0,
+   "in_reverted": 45
+  },
+  {
+   "family": "3",
+   "executions": 107476,
+   "transactions": 92405,
+   "eth": 12223.923884256437,
+   "deletes": 107476,
+   "in_reverted": 30
+  },
+  {
+   "family": "4",
+   "executions": 450080,
+   "transactions": 359749,
+   "eth": 89813.51614679812,
+   "deletes": 450080,
+   "in_reverted": 2545
+  },
+  {
+   "family": "5",
+   "executions": 63871,
+   "transactions": 23615,
+   "eth": 397.04841003501787,
+   "deletes": 0,
+   "in_reverted": 1
+  }
+ ],
+ "depth": [
+  {
+   "depth": 0,
+   "executions": 1664965,
+   "transactions": 1664964
+  },
+  {
+   "depth": 1,
+   "executions": 518733,
+   "transactions": 323395
+  },
+  {
+   "depth": 2,
+   "executions": 3281156,
+   "transactions": 114624
+  },
+  {
+   "depth": 3,
+   "executions": 5845,
+   "transactions": 1110
+  },
+  {
+   "depth": 4,
+   "executions": 976,
+   "transactions": 211
+  }
+ ],
+ "depth_by_family": [
+  {
+   "family": "1",
+   "d0": 1554393,
+   "d1plus": 106452,
+   "in_init_code": 231
+  },
+  {
+   "family": "2",
+   "d0": 0,
+   "d1plus": 3189403,
+   "in_init_code": 0
+  },
+  {
+   "family": "3",
+   "d0": 91843,
+   "d1plus": 15633,
+   "in_init_code": 107296
+  },
+  {
+   "family": "4",
+   "d0": 0,
+   "d1plus": 450080,
+   "in_init_code": 95325
+  },
+  {
+   "family": "5",
+   "d0": 18729,
+   "d1plus": 45142,
+   "in_init_code": 2
+  }
+ ],
+ "beneficiary_kind": [
+  {
+   "beneficiary_kind": "zero",
+   "executions": 3189586,
+   "with_value": 4,
+   "eth": 0.06228082820417498
+  },
+  {
+   "beneficiary_kind": "no code",
+   "executions": 1589922,
+   "with_value": 1211382,
+   "eth": 43684.65116326604
+  },
+  {
+   "beneficiary_kind": "contract",
+   "executions": 637679,
+   "with_value": 544406,
+   "eth": 104036.00354449189
+  },
+  {
+   "beneficiary_kind": "eip-7702 delegation",
+   "executions": 54389,
+   "with_value": 47154,
+   "eth": 1913.320453597326
+  },
+  {
+   "beneficiary_kind": "self",
+   "executions": 98,
+   "with_value": 9,
+   "eth": 1.561174578730209
+  },
+  {
+   "beneficiary_kind": "precompile",
+   "executions": 1,
+   "with_value": 0,
+   "eth": 0.0
+  }
+ ],
+ "contract_is_sender": {
+  "n": 0
+ },
+ "straddle": {
+  "executions": 4878,
+  "transactions": 3278
+ },
+ "tx_type": [
+  {
+   "tx_type": 2,
+   "transactions": 2047425
+  },
+  {
+   "tx_type": 0,
+   "transactions": 9721
+  },
+  {
+   "tx_type": 4,
+   "transactions": 520
+  },
+  {
+   "tx_type": 1,
+   "transactions": 275
+  }
+ ],
+ "senders": [
+  {
+   "family": "1",
+   "senders": 22
+  },
+  {
+   "family": "2",
+   "senders": 826
+  },
+  {
+   "family": "3",
+   "senders": 5520
+  },
+  {
+   "family": "4",
+   "senders": 1217
+  },
+  {
+   "family": "5",
+   "senders": 773
+  }
+ ],
+ "senders_total": {
+  "senders": 8265
+ },
+ "sender_concentration": {
+  "le10": 7312,
+  "gt1000": 54,
+  "txs_gt1000": 1946799,
+  "txs": 2057941
+ }
+}

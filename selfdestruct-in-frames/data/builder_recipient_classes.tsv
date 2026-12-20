@@ -1,0 +1,5 @@
+class	recipients	eth	n_payments	pct_of_total_eth	pct_of_total_payments
+EOA	1504	22670.492	1027571	48.265	61.911
+contract, needs >2300 gas	361	12655.099	164569	26.943	9.915
+contract, accepts	135	11408.942	347722	24.290	20.950
+# sample = top 2000 of 34,999 beneficiaries by ETH, covering 99.5% of 46970.4 ETH and 92.8% of 1659766 payments (benef_raw.tsv)

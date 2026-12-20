@@ -1,0 +1,10 @@
+pattern	recipient	value_wei	gas	method	source
+PaymentForwarder (SELFDESTRUCT), real transactions, median	all	median payment	29022	median of gas_used, 23655 real txs to 0xfeee…7ffc, 0 failed	panda, blocks 26629505-26649505 (canonical_execution_transaction)
+PaymentForwarder (SELFDESTRUCT), real transactions, min	all	-	28962	min of gas_used, same sample	panda, same
+PaymentForwarder (SELFDESTRUCT), real transactions, max	all	-	54022	max of gas_used, same sample	panda, same
+plain value transfer, no code at recipient	EOA / empty account	1 wei	21000	eth_estimateGas, override forwarder's own code to 0x (so it's a plain tx, not a CALL from inside EVM)	node http://reth.dappnode:8545, block 26649505
+plain value CALL, full gas	Lido: Execution Layer Rewards Vault 0x388c818c…b19297	1 wei	22446	eth_estimateGas, from=0xfeee…7ffc (so cost is attributable to the same payer), state override: forwarder code kept (so this is "what a CALL from the forwarder's own contract would cost", worst case for the comparison)	node, block 26649505
+plain value CALL, full gas	Lido: Execution Layer Rewards Vault	its own median payment (7,689,167,195,532,252 wei)	22446	eth_estimateGas, from=0xfeee…7ffc	node, block 26649505
+plain value CALL, full gas	Safe 1.4.1 proxy 0x149b41b1…fd2f014e5 (2nd-largest contract recipient by ETH, 8,283.8 ETH)	its own median payment (3,753,851,947,429,723 wei)	27674	eth_estimateGas, from=0xfeee…7ffc	node, block 26649505
+MultiPaymentForwarder, 0 entries (= PaymentForwarder shape)	-	-	21000 (intrinsic) + 7669 (execution)	gattaca-com/helix README gas model, Prague/Osaka figures	contracts/README.md, gattaca-com/helix (quoted, not reproduced independently)
+MultiPaymentForwarder, N entries	-	-	21000 + 4/16 per calldata byte + 2400/access-list-addr + 1900/storage-key + 10195 + 14483*N (adjustments: -2600 recipient already accessed, +25000 empty-account payment >0, -6700 zero-amount entry, -2500 leg in access list, N>=1)	same	same

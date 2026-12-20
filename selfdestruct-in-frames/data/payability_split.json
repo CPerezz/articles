@@ -1,0 +1,146 @@
+{
+ "by_family_tag_verdict": {
+  "1|real|call fails": {
+   "payments": 422,
+   "eth": 6.168693396459392,
+   "pairs": 5
+  },
+  "1|real|call works": {
+   "payments": 245332,
+   "eth": 10641.126679230127,
+   "pairs": 6489
+  },
+  "1|real|needs >2300 gas": {
+   "payments": 289766,
+   "eth": 13708.450714762712,
+   "pairs": 3011
+  },
+  "1|real|no code": {
+   "payments": 1125310,
+   "eth": 22845.36408828584,
+   "pairs": 27872
+  },
+  "3|real|call fails": {
+   "payments": 145,
+   "eth": 0.2874611524753962,
+   "pairs": 145
+  },
+  "3|real|call works": {
+   "payments": 1151,
+   "eth": 5.334647911523761,
+   "pairs": 1151
+  },
+  "3|real|needs >2300 gas": {
+   "payments": 2362,
+   "eth": 2692.163461530957,
+   "pairs": 2362
+  },
+  "3|real|no code": {
+   "payments": 14665,
+   "eth": 6581.156188323622,
+   "pairs": 14665
+  },
+  "3|round trip|call works": {
+   "payments": 3,
+   "eth": 1.1451230744722674,
+   "pairs": 3
+  },
+  "3|round trip|needs >2300 gas": {
+   "payments": 8,
+   "eth": 2862.6270000000004,
+   "pairs": 8
+  },
+  "3|round trip|no code": {
+   "payments": 131,
+   "eth": 80.5081084758929,
+   "pairs": 131
+  },
+  "4|real|call fails": {
+   "payments": 878,
+   "eth": 124.79029314499209,
+   "pairs": 407
+  },
+  "4|real|call works": {
+   "payments": 1727,
+   "eth": 1557.4073902662997,
+   "pairs": 1725
+  },
+  "4|real|needs >2300 gas": {
+   "payments": 61,
+   "eth": 1811.8505808676443,
+   "pairs": 58
+  },
+  "4|real|no code": {
+   "payments": 60095,
+   "eth": 13977.459064276387,
+   "pairs": 45892
+  },
+  "4|round trip|call fails": {
+   "payments": 80,
+   "eth": 40424.42690824931,
+   "pairs": 80
+  },
+  "4|round trip|call works": {
+   "payments": 83,
+   "eth": 57.40898853487948,
+   "pairs": 82
+  },
+  "4|round trip|needs >2300 gas": {
+   "payments": 6,
+   "eth": 31850.96343705291,
+   "pairs": 6
+  },
+  "4|round trip|no code": {
+   "payments": 2,
+   "eth": 7.5609110000616235,
+   "pairs": 2
+  },
+  "5|real|call fails": {
+   "payments": 212,
+   "eth": 0.473742754066772,
+   "pairs": 36
+  },
+  "5|real|call works": {
+   "payments": 42107,
+   "eth": 81.42187765174074,
+   "pairs": 28611
+  },
+  "5|real|needs >2300 gas": {
+   "payments": 1157,
+   "eth": 11.243588417861922,
+   "pairs": 137
+  },
+  "5|real|no code": {
+   "payments": 15649,
+   "eth": 233.61027054037228,
+   "pairs": 1044
+  },
+  "5|round trip|no code": {
+   "payments": 1570,
+   "eth": 20.312260446870148,
+   "pairs": 142
+  }
+ },
+ "totals": {
+  "real|call fails|eth": 131.7202,
+  "real|call fails|payments": 1657,
+  "real|call works|eth": 12285.2906,
+  "real|call works|payments": 290317,
+  "real|needs >2300 gas|eth": 18223.7083,
+  "real|needs >2300 gas|payments": 293346,
+  "real|no code|eth": 43637.5896,
+  "real|no code|payments": 1215719,
+  "round trip|call fails|eth": 40424.4269,
+  "round trip|call fails|payments": 80,
+  "round trip|call works|eth": 58.5541,
+  "round trip|call works|payments": 86,
+  "round trip|needs >2300 gas|eth": 34713.5904,
+  "round trip|needs >2300 gas|payments": 14,
+  "round trip|no code|eth": 108.3813,
+  "round trip|no code|payments": 1703
+ },
+ "real_payments_call_fails_share": 0.0009200244969709151,
+ "real_eth_call_fails_share": 0.0017733331934711085,
+ "real_payments": 1801039,
+ "real_eth": 74278.30874251308
+}

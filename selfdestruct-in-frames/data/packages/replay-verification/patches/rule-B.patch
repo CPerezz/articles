@@ -1,0 +1,186 @@
+diff --git a/src/ethereum/forks/bogota/vm/instructions/system.py b/src/ethereum/forks/bogota/vm/instructions/system.py
+index ac4e0ccdf..f304f3703 100644
+--- a/src/ethereum/forks/bogota/vm/instructions/system.py
++++ b/src/ethereum/forks/bogota/vm/instructions/system.py
+@@ -11,6 +11,7 @@ Introduction
+ Implementations of the EVM system related instructions.
+ """
+ 
++import os
+ from dataclasses import dataclass
+ from typing import final
+ 
+@@ -315,6 +316,19 @@ def create2(evm: Evm) -> None:
+         salt,
+         memory_read_bytes(evm.memory, memory_start_position, memory_size),
+     )
++    # ponytail test hook (EIP-8141 #12951's address collision): a real
++    # search costs ~2**80 operations (EIP-3607). When
++    # REPLAY_COLLISION_SALT/_DEPLOYER/_ADDRESS are set and this CREATE2's
++    # salt and caller match, force its address to the one the search
++    # would have found, so the replay can be exercised directly.
++    if (
++        os.environ.get("REPLAY_COLLISION_SALT") == salt.hex()
++        and os.environ.get("REPLAY_COLLISION_DEPLOYER")
++        == evm.current_target.hex()
++    ):
++        contract_address = Address(
++            bytes.fromhex(os.environ["REPLAY_COLLISION_ADDRESS"])
++        )
+ 
+     generic_create(
+         evm,
+@@ -799,9 +813,14 @@ def selfdestruct(evm: Evm) -> None:
+     if beneficiary != originator:
+         emit_transfer_log(evm, originator, beneficiary, originator_balance)
+ 
+-    # Register account for deletion iff created in same transaction
+-    if originator in tx_state.created_accounts:
+-        evm.accounts_to_delete.add(originator)
++    # Rule B (SENDALL in frame transactions, EIP-4758 as clarified by
++    # #12823): in a frame transaction `SELFDESTRUCT` only moves the
++    # balance (above) and halts; it never deletes. Other transaction
++    # types keep today's EIP-6780 behaviour unchanged.
++    if evm.tx_env.frame_context is None:
++        # Register account for deletion iff created in same transaction
++        if originator in tx_state.created_accounts:
++            evm.accounts_to_delete.add(originator)
+ 
+     # HALT the execution
+     evm.running = False
+diff --git a/tests/bogota/eip8141_frame_transactions/test_replay_collision.py b/tests/bogota/eip8141_frame_transactions/test_replay_collision.py
+new file mode 100644
+index 000000000..82dd473b9
+--- /dev/null
++++ b/tests/bogota/eip8141_frame_transactions/test_replay_collision.py
+@@ -0,0 +1,130 @@
++"""
++Replay through a secp256k1/CREATE2 address collision, EIP-8141 #12951.
++
++A real collision search costs ~2**80 operations (the EIP-3607 estimate).
++Finding one is out of scope here: a test-only hook in `create2()`
++(`REPLAY_COLLISION_SALT`/`_DEPLOYER`/`_ADDRESS`) forces one CREATE2's
++address to a chosen secp256k1 key's address instead, so the replay can
++be exercised directly against EELS. See `replay-verification/REPORT.md`
++for which candidate rule this does and does not close.
++
++The construction (#12951's table): a `DEFAULT`-frame payer contract
++creates the sender with `CREATE2` from initcode that `SELFDESTRUCT`s,
++then approves payment in that same frame -- so the nonce increment
++from payment approval lands in the same frame that creates and
++destroys the account, unlike `test_self_destructed_sender_replays_
++sponsored_transaction`'s cases, where payment approval is always a
++separate `VERIFY` frame.
++
++This test assumes no mitigation (today's rule T): both inclusions
++succeed and the payer is charged twice. Run against a worktree that
++implements one of the candidate rules, it fails instead -- the
++replay-verification logs record each rule's actual failure.
++"""
++
++import os
++
++import pytest
++from execution_testing import (
++    Account,
++    Address,
++    Alloc,
++    Block,
++    BlockchainTestFiller,
++    Bytes,
++    Frame,
++    Initcode,
++    Op,
++    Storage,
++    Transaction,
++)
++
++from .spec import Spec, ref_spec_8141
++from .test_proof_accounts import DEPLOY_GAS, SALT, make_owner
++
++REFERENCE_SPEC_GIT_PATH = ref_spec_8141.git_path
++REFERENCE_SPEC_VERSION = ref_spec_8141.version
++
++pytestmark = pytest.mark.valid_from("Bogota")
++
++
++def test_collision_route_sender_is_create2_address(
++    blockchain_test: BlockchainTestFiller,
++    pre: Alloc,
++) -> None:
++    """
++    Replay a frame transaction whose sender is both a secp256k1 key's
++    address and a payer's `CREATE2` address.
++    """
++    owner = make_owner("secp256k1", pre, 1)
++    sender = Address(bytes(owner.signer))
++    beneficiary = pre.fund_eoa(amount=1)
++
++    initcode = Initcode(
++        deploy_code=Bytes(b""),
++        initcode_prefix=Op.SELFDESTRUCT(beneficiary),
++    )
++    deploy_data = bytes(SALT) + bytes(initcode)
++
++    payer = pre.deploy_contract(
++        Op.CALLDATACOPY(0, 32, Op.SUB(Op.CALLDATASIZE, 32))
++        + Op.POP(
++            Op.CREATE2(
++                0, 0, Op.SUB(Op.CALLDATASIZE, 32), Op.CALLDATALOAD(0)
++            )
++        )
++        + Op.APPROVE(0, 0, Spec.APPROVE_PAYMENT),
++        balance=10**18,
++    )
++
++    os.environ["REPLAY_COLLISION_SALT"] = bytes(SALT).hex()
++    os.environ["REPLAY_COLLISION_DEPLOYER"] = bytes(payer).hex()
++    os.environ["REPLAY_COLLISION_ADDRESS"] = bytes(sender).hex()
++
++    SLOT_PAID_RUNS = 0x01
++    SLOT_LAST_BALANCE = 0x02
++    funding = 10**18
++    witness = pre.deploy_contract(
++        Op.SSTORE(
++            SLOT_PAID_RUNS,
++            Op.ADD(
++                Op.SLOAD(SLOT_PAID_RUNS),
++                Op.LT(Op.BALANCE(payer), Op.SLOAD(SLOT_LAST_BALANCE)),
++            ),
++        )
++        + Op.SSTORE(SLOT_LAST_BALANCE, Op.BALANCE(payer))
++        + Op.STOP,
++        storage={SLOT_LAST_BALANCE: funding},
++    )
++
++    tx = Transaction(
++        sender=sender,
++        nonce=0,
++        frames=[
++            owner.proof(),
++            Frame.verify(flags=Spec.APPROVE_EXECUTION),
++            Frame.default(
++                target=payer,
++                data=deploy_data,
++                flags=Spec.APPROVE_PAYMENT,
++                **DEPLOY_GAS,
++            ),
++            Frame.sender(target=witness),
++        ],
++    )
++    checker = pre.fund_eoa()
++
++    def check() -> Transaction:
++        return Transaction(sender=checker, to=witness, gas_limit=1_000_000)
++
++    witness_storage = Storage()
++    witness_storage[SLOT_PAID_RUNS] = 2
++    witness_storage.set_expect_any(SLOT_LAST_BALANCE)
++    blockchain_test(
++        pre=pre,
++        blocks=[Block(txs=[tx, check()]), Block(txs=[tx, check()])],
++        post={
++            sender: Account.NONEXISTENT,
++            witness: Account(storage=witness_storage),
++        },
++    )
